@@ -93,13 +93,29 @@ Table 2. Registry of ATD's main variables.
 
 # Part I. ATD Mechanics
 
+## Introduction. From Symptoms to Mechanism
+
+Why do individual operations sometimes speed up while the work as a whole slows down? A specialist finds the information they need more quickly, yet more often has to revisit a decision already made. Departments respond to one another on time, yet by the time they reach agreement, some of the original conditions have changed. The report shows how much work was completed. It is much harder to see how much effort went into making sense, once again, of a problem the participants had already solved.
+
+These phenomena are usually studied at different levels. For individuals, the focus is on interruptions and regaining attention. For organizations, it is on rework, losses when responsibility changes hands, and delayed decisions. “Adaptation Threshold Dynamics and Systemic Effects of Distributed Cognition” (ATD) asks how these phenomena might be connected. The hypothesis is that environmental change can impose interdependent demands faster than people and the systems that support their work can turn accumulated experience into a way of acting that they understand, have verified, and can pass on.
+
+This lag can feed back into the work. Under deadline pressure, it makes sense to take the immediate action and leave the exception for later analysis. That lets the work finish today. Tomorrow the same case reaches someone else, who has to reconstruct the grounds for the decision. When the next change arrives, that person is already spending time on the reconstruction. Another outcome is possible. If the first analysis leaves behind an accessible rule and a way to check when it applies, the next participant can build on what has already been established. Two actions that are equally successful today can therefore leave the system with either more or fewer options tomorrow.
+
+The **adaptation threshold** denotes the range in which growing demand for work on the task itself, coordination, and adaptation to change approaches or exceeds the capacity of the system of cognition. Different parts of the system enter this range at different times. Spare capacity in several departments is of little help if a single overloaded specialist has to examine every exception. Other signs may become visible before overall output falls: longer recovery after a disruption, the loss of independent checks, and growing reliance on a single person or system holding the solution.
+
+This raises a distinction central to ATD. A system can restore output by using an external tool that keeps track of dependencies and coordinates actions. Another way to reach the same output is for participants themselves to master this way of working with the tool's support. As long as conditions remain familiar, the results may be identical. The difference becomes apparent when participants have to notice a change, reconsider the grounds for a decision, and continue working after their usual support fails.
+
+The Think Horizons Model (THM) explains how a person maintains and reconstructs a complex solution. ATD follows what happens to that solution next: what survives handoff between people, which operations external tools take over, and how local gains and losses spread through the system. The unit of analysis in §1 is therefore a specific work episode. In the second part of the study, observed series, historical reconstruction, and four conditional scenarios make it possible to examine the consequences of this mechanism at different scales.
+
 
 ## 1. Unit of Analysis and the System of Cognition
+
+What actually changes when a system adapts? Two teams may complete the same amount of work in a week. In one team, every new case requires the same experienced specialist. In the other, the first analysis yields a rule that allows the next employee to make a decision independently and recognize an exception. Today the teams achieve the same results. Tomorrow, if two exceptions arise at once or the specialist is busy, the difference in what each team has learned will become apparent. Seeing that difference requires following a particular decision through the work.
 
 
 ### 1.1. Primary Unit of Analysis
 
-The primary unit is a working episode of a specific cognitive node within a comparable window, linked to a task version, a position in the distributed flow, available supports, and the systemic consequences of the outcome.
+The primary unit of analysis in ATD is a **work episode involving an individual or a group**. An episode has a particular version of the task, the conditions under which it arose, participants, the information available to them, and a criterion for completion. What defines its boundary is the decision that has to be made. An employee choosing an action under a known rule is addressing one task. When a condition comes to light under which the rule itself no longer applies, a different task arises. A tracking system may still record both under a single request. What matters for the analysis is the point at which someone noticed the change, had the opportunity to reconsider how the problem was framed, and passed the result on. Table 3 brings together the information needed to compare such episodes.
 
 
 Table 3. ATD's primary unit of analysis.
@@ -115,35 +131,36 @@ Table 3. ATD's primary unit of analysis.
 
 ### 1.2. Cognitive System and System of Cognition
 
-A **cognitive system** is the execution contour: a cognitive agent or a distributed cognitive system that performs intellectual work, retains a working model, verifies the result, and produces a trace. A **distributed cognitive system** denotes a stable carrier of joint cognitive work distributed among people, IIS-based supports, roles, and artifacts. A **system of cognition** enables that work through people, roles, procedures, interfaces, documents, environmental memory, verification protocols, and IIS-based supports.
+Every decision involves someone who carries out the work and an environment that makes that work possible. Here, a **cognitive system** is the part of this arrangement that builds a model of the task, acts, and checks the result. One person can do this work, as can a group that works together consistently with external supports. The **system of cognition** also encompasses the roles, permissions, procedures, documents, memory, interfaces, and tools that make information available when it is needed. This distinction matters for determining the threshold. A person may be adequately qualified yet unable to verify a decision in time if its grounds are held in another department, access is restricted, and the deadline for a response is approaching. The threshold reflects what the organization of the work as a whole makes possible.
 
-The threshold is a property of the system of cognition. Including an external element in that system does not imply that humans retain decision ownership: the external contour may be a tool, a joint participant, or the actual functional owner of orchestration.
+A stable group with shared supports acquires the capacity to function as a distributed cognitive system. Ownership of a particular decision may remain with the people involved, be shared with an IIS, or shift to an external system.
 
 Bounded rationality and cognitive load theory explain why local resources for processing information and constructing schemas are finite. The theory of organizations as information-processing systems and research on organizational memory support extending this reasoning to a distributed system of cognition. Its effective capacity depends on individual capabilities, the structure of coordination, access to a shared trace, and the cost of recovering context.
 
 
 ### 1.3. Local Adaptation Vector and System-Level Resultant
 
-Adaptation to complexity is a neutral general process. Each local episode may have:
+After an episode, one can ask what task the system is now able to tackle next. If the participants have mastered a new way of working, can transfer it, and can recover after a disruption, adaptation is expansive. If successful performance is accompanied by the loss of a previously available check or growing dependence on a single person or system, adaptation is erosive. A mixed outcome is also possible: for example, work may be completed faster while the ability to investigate an exception declines. When the only information available is the number of requests closed, the direction of adaptation remains undetermined.
 
-- an expanding vector: the available range of modes, ability to sustain them, and recoverability increase;
-- an eroding vector: practice, ownership, or the available range decreases;
-- a mixed vector: local function improves while another property is lost;
-- an indeterminate vector: the data are insufficient for classification.
-
-The system-level resultant is not a simple average. It is determined by the distribution of local vectors, taking into account node criticality, systemic weight, dependencies, duration, reversibility, and the ability to propagate consequences. ATD's empirical curves observe environmental pressure and the aggregate trace of the response, rather than directly observing the direction of each local episode.
+To move from the episode to the organization, it matters **where** the gain or loss occurred. A delay affecting the specialist who handles every exception reaches many workstations. The same delay at one of several interchangeable points may pass almost unnoticed. Its duration, reversibility, the cost of error, and the availability of someone or something else to take over all matter. Averages across people and even total output therefore provide only part of the picture.
 
 
 ### 1.4. Variable Levels and Scales of Description
 
-`D_cog / K_cog` belong to the resource architecture. CDI composites are proxies. `CDI_effective`, `K_effective`, ownership, human agency, and valid transfer are latent states. Future trajectories are synthetic outputs.
+ATD distinguishes the observable traces of work, indicators constructed from observations, and states that must be reconstructed from several indicators. `D_cog / K_cog` belong to the resource architecture. CDI composites are proxies. `CDI_effective`, `K_effective`, ownership, human agency, and valid transfer are latent states. Future trajectories are synthetic outputs.
 
 Coefficients do not transfer automatically between individuals, organizations, and macrosystems. Each scale requires a separate adapter specifying the decision unit, dependencies, owner, cost of error, form of the trace, and available observations.
+
+The first step in this reconstruction is to see how the result of one task becomes a condition for the next.
 
 
 ## 2. Nested Cycles, External Support, and the Trace
 
-**Artificial intelligence (AI)** denotes the technological basis in this model: models and methods for processing, analysis, and generation. An **IIS** is a working external contour combining AI, data, memory, interfaces, instructions, tools, access rights, and task-execution rules. An IIS is not treated as an independent human cognitive agent and does not have its own motivational contour in the human sense; goals and criteria come from people, developers, the organization, and the process. Extended cognition and cognitive offloading show that moving operations into an external contour is a normal mechanism of human cognition. Research on generative AI and OECD 2026 show that externally supported performance can improve without an equivalent increase in internal ability. ATD therefore assesses not IIS use itself but the preservation of goals, understanding, verification, independent reconstruction, redirection, and responsibility.
+Consider two research groups continuing a single series of observations after a measuring instrument has been replaced. Before they can judge whether the process under observation has changed, they need to establish how readings from the old and new instruments relate to each other. This gives rise to a nested cycle with its own task, input data, and verification. Using control samples, the groups derive a conversion rule. They must then return to the original question: over what part of the series is the conversion reliable enough to draw conclusions about the process itself?
+
+External support can take over part of this work. A protocol records the calibration conditions, software calculates the coefficients, and an AI assistant finds the required version of the specification. **Artificial intelligence (AI)** here denotes methods of processing, analysis, and generation. An **information-intellectual system (IIS)** combines these methods with data, memory, tools, an interface, and rules for access. People and the organization set its goals and criteria. Depending on how the work is organized, an IIS may perform a single operation or take over the coordination of a substantial part of the solution.
+
+Moving an operation into the external environment does reduce the burden on the person. A researcher has no need to memorize every coefficient if a reliable record is available. Substantive verification takes place where the two tasks meet. A coefficient can be calculated correctly yet apply to a different measurement range. What the result of the nested cycle means for the original task depends on how it was checked and incorporated into that task. Figure 1 shows this sequence. [ATD evidence on cognitive offloading](corpus-claims-full.md#cl-atd-cl-p09br24-005)
 
 
 Figure 1. Nested thinking cycle, external support, and trace formation.
@@ -161,24 +178,16 @@ flowchart LR
     EXT --> V
 ```
 
-Nesting of operations is not equivalent to orchestration order. Many child cycles may run quickly while remaining uncoordinated.
-
-External support becomes part of the parent cycle only after verification and integration. A strong trace makes it possible to reconstruct the goal, grounds, constraints, alternatives, verification, and conditions of applicability. Coherent text without such recoverability remains a weak trace.
+The work leaves a **decision trace**. If the shared series retains only the converted value, the next group can use it for as long as the conditions remain the same. If the original readings, the verified range, the grounds for choosing the correction, and the circumstances that call for revising it are available, the group can reconstruct how the decision was made. The strength of the trace is apparent in the work that the next participant can carry forward. It is at handoff that the question of ownership becomes visible.
 
 
 ## 3. Distributed Flow, Context Handoff, and Ownership
 
-What is handed off in a distributed system is a model at a particular stage of assembly: its goal, dependencies, constraints, grounds for verification, risks, and potential for further modification.
+Suppose the second group obtains measurements outside the verified range. The participants received the same file and the same formula their colleagues used. What matters now is whether they can recognize that the task has changed. Applying the correction mechanically, requesting additional calibration, and analyzing the two parts of the series separately are three choices with different consequences for the scientific conclusion.
 
-Actual ownership is manifested in the ability to:
+**Actual decision ownership** can be seen in the ability to reconstruct the goal and its essential dependencies, develop alternatives, choose among them, check the result, and change course when necessary. When ownership is distributed, different people may perform these functions. In this example, one group knows the characteristics of the instruments, while the other is responsible for making the readings in the series comparable. Joint ownership arises when both groups have access to information about the calibration limit and either can initiate a review whose implications will be taken into account in the overall conclusion.
 
-1. formulate the problem;
-2. construct a working model;
-3. develop alternatives;
-4. choose a trajectory;
-5. substantively reject or redirect a decision;
-6. accept its consequences;
-7. independently reconstruct its grounds.
+Table 4 distinguishes performing an operation, carrying out a partial check, formally confirming a result, and holding joint or full ownership. Formal approval of a result illustrates the practical importance of the distinction. An employee may be responsible for issuing a report yet receive only a final value from the IIS. If an external system retains the relevant conditions, available options, and means of verification, the signature establishes the employee’s responsibility for approval, while functional ownership of the calculation remains with the external system.
 
 
 Table 4. Criteria for actual decision ownership.
@@ -191,25 +200,27 @@ Table 4. Criteria for actual decision ownership.
 | Shared ownership | Participation in framing, modeling, and redirection | Shared |
 | Full ownership | Retention of the full cycle and its consequences | Yes |
 
+**Human agency** is evident when participants can raise a question in their own name, bring a condition they have noticed back into the shared model, give reasons for a different course of action, and have those reasons considered. This requires competence, access to context, time, and authority together. A researcher may have the necessary qualifications, yet if only the final number is available at handoff, the environment sharply limits the researcher’s practical ability to own the decision. This raises a further question: what must the researcher understand about the subject to recognize a consequential change?
+
 
 ## 4. Domain Breadth, Depth, and Flattening
 
-Domain breadth reflects the set of recognizable objects and operations. Domain depth is the ability to see connections, constraints, exceptions, and the consequences of change.
+A library of corrections expands the range of situations a researcher can handle. The researcher recognizes more instruments, finds more methods, and chooses an appropriate entry more quickly. This is **domain breadth**: the variety of objects and operations available. **Domain depth** is apparent in an understanding of the relationships that determine which option to choose. In the instrument example, these include the calibration range, the pattern of disagreement between readings, and the precision required for the conclusion. Outside the verified range, the familiar formula remains just as easy to apply, even though the grounds for using it have changed.
 
-Increasing breadth without depth creates a false sense of accessibility. Flattening of the domain model increases the risk of transfer errors, weak traces, and rework.
+Flattening occurs when the range of available actions expands while important differences between their conditions of use become harder to see. It can coexist with good performance on routine tasks for a long time. Depth can be tested with a new case in which most features are familiar but one constraint changes the decision. Whether participants notice that constraint, which check they choose, and whether they can explain the consequences indicate how much of their domain model they retain.
 
 ```formula-note
 DomainDepth ≠ OrchestrationOrder(N)
 ```
 
-A reduction in domain depth decreases the likelihood of independently assembling and verifying a model of order `N`, but the order itself is determined by coordination of the flow of interdependent decisions.
+Domain depth and orchestration order describe different properties of a solution. A specialist may understand the behavior of both instruments in detail. For several groups to produce a single reproducible series, they must also coordinate rules for measurement, the transfer of metadata, the handling of exceptions, and the revision of values already published. Domain depth helps the groups establish and verify that coordination. Orchestration order is determined by the interdependent decisions the system can maintain together. If one specialist recognizes a critical limit but the shared way of working fails to preserve it, later participants will have to bear the cost of recognizing it again.
 
 
 ## 5. Systematization Debt
 
-`SysDebt` arises when changing reality and decisions are not converted promptly into stable, verifiable, transferable models. The system pays repeatedly through search, reconstruction, handoff loss, rework, and verification.
+The initial calibration takes time and produces new knowledge. The situation is different when the limit of applicability is already known but was recorded only in correspondence between two researchers. The shared procedure still recommends a single correction for the entire range. The next group encounters a discrepancy, tracks down the people who did the earlier work, reconstructs the instruments’ history, and corrects its own series. The effort is real, even though the same result had already been achieved.
 
-Research on organizational memory, documentation decay, and discrepancies between prescribed work and actual practice supports particular forms of repeated context reconstruction. `SysDebt` is broader than documentation debt: it encompasses the entire accumulated gap between changed working reality and stable models, traces, rules, and methods of handing off decisions.
+**Systematization debt** (`SysDebt`) arises when changes in the conditions of work and solutions already found are not incorporated quickly enough into stable models that participants can verify and pass on. The debt can persist even when documentation is extensive. If the record of the calibration limit is inaccessible when a correction must be chosen, or if no one is responsible for changing the shared procedure, participants still have to reconstruct the context. Research on organizational memory and on discrepancies between formal procedures and actual practice supports individual links in this mechanism.
 
 
 Figure 2. How incomplete adaptation accumulates systematization debt and increases pressure.
@@ -228,6 +239,8 @@ flowchart TD
     G --> I["Effective available capacity decreases (K_effective ↓)"]
 ```
 
+Debt has an accumulated stock and a current servicing cost. Repeating the analysis allows a group to finish today’s work. Incorporating the calibration limit into the shared rule, along with the original data and a means of verification, can reduce future costs for all groups. The ATD flow equation expresses this distinction:
+
 ```formula-note
 ΔSysDebt(t) =
 UnstructuredChange(t)
@@ -237,18 +250,24 @@ UnstructuredChange(t)
 - EffectiveSystematization(t)
 ```
 
-This is a map of flows, not a ready-made additive metric. Effective systematization should reduce the future cost of search, handoff, recovery, and revision.
+The formula identifies the flows that add to the debt and those that pay it down. Quantification requires comparable units and an accounting for overlap. For example, an hour spent searching again may appear both in the handoff log and in the rework report, even though the people involved spent that hour only once. The effect of systematization is tested in subsequent comparable episodes: does it cost less to find the grounds for the decision, pass them on, reconstruct the decision, and correct an error?
+
+This closes the feedback loop shown in Figure 2. Servicing earlier decisions creates new demands and takes up resources needed to adapt to the next change. Even if the incoming flow stays the same, effective pressure can rise and the capacity available for new work can fall. Section 6 examines this dynamic in defining the adaptation threshold.
 
 
 ## 6. Adaptation Threshold, Effective Dynamics, and Orchestration Order
 
+In the measurement example, both groups were able to continue the series. The difference emerged later. Where the calibration limit had been incorporated into the shared rule, the next exception could be detected in the course of ordinary work. Where it remained in correspondence, the same result again required searching, discussion, and verification. The flow of new measurements could stay the same even as the load on participants grew. This is one way a system can approach the adaptation threshold.
+
 
 ### 6.1. Resource Architecture
 
-`D_cog` specifies total demand, while `K_cog` specifies available capacity. Adaptation work consumes the same resource as substantive activity. The threshold takes the form of a gradient: as demand approaches capacity, the costs of errors, recovery, and coordination increase.
+Work on the task itself and adaptation to change draw on the same resources. When a new task arrives, time spent reconstructing lost context has already been committed. The architecture of total cognitive demand, `D_cog`, therefore includes doing the work itself, adapting, coordinating, recovering, and servicing accumulated debt. Distinguishing these components helps identify where costs arise. Adding them quantitatively requires checking the units and identifying overlaps. A single conversation can both reconstruct how a previous decision was made and coordinate the actions of two groups. ATD uses `K_cog` to denote the available resource capacity. As this capacity is used up, the ability to adapt to change gradually declines.
 
 
 ### 6.2. DigitalFlow and Baseline Pressure
+
+Digitization changes this demand in several ways. Moving an old report to an accessible archive makes it easier to find. A new measurement tolerance requires the groups working with the data to establish which results it affects. Ten copies of a report that no one consults and one rule change on which ten active procedures depend place different demands on the people doing the work. For this reason, the move from digital flow, `DigitalFlow`, to baseline pressure, `CDI_base`, takes account of the material’s origin, its active dependencies, how quickly it is updated, and the coordination it requires. Generating new material also creates work for those who must select it, check it, and incorporate it into a solution.
 
 Recent reviews describe information overload as a multilevel phenomenon: workload is shaped not only by the volume of messages reaching an individual but also by platform architecture, interruption frequency, delivery modes, and the organization of the digital environment. In ATD, this supports interpreting `DigitalFlow` as a producer of additional work across the full cycle, rather than a neutral information-delivery channel.
 
@@ -271,7 +290,7 @@ w1·NativeCreation(t)
 w2 < w1
 ```
 
-Flow is not equivalent to pressure. Active connectivity, update velocity, and coordination demand matter more than passive storage. `Replication` and `MachineGeneration` need not enter `CDI_base` as separate linear terms: their effects may operate through active connectivity, update velocity, coordination demand, and verification cost. Machine generation creates not only output but also a workload of selection, correction, and integration. Exact weights and channels are calibrated by domain.
+The contribution of copying and machine generation to pressure depends on the proportion of material that enters active workflows and requires verification.
 
 
 ### 6.3. Average and High-Load Contours
@@ -281,7 +300,7 @@ CDI_mean(t)
 CDI_high_load(t)
 ```
 
-The high-load contour represents decision centers and nodes in the heavy tail. The tail multiplier is not a universal constant.
+Pressure is unevenly distributed. A group may have time to spare overall while every disputed result awaits a decision from a single metrologist. To assess such concentration, the multiplier for the high-load contour is determined from the observed distribution.
 
 
 ### 6.4. Effective Pressure
@@ -299,9 +318,9 @@ F_CDI(
 )
 ```
 
-Baseline pressure, debt, the coordination tax, verification, dependency, and the consequences of regression increase `CDI_effective`. Valid orchestration compression reduces the recurring cost of coordination.
+Two factors come into play here. Earlier inconsistencies increase the amount of work that must be done now. At the same time, only part of the participants’ knowledge and time is available at the point where work is constrained. The first factor is reflected in effective pressure, `CDI_effective`, and the second in effective available capacity, `K_effective`. Debt, coordination, verification, and dependence increase effective pressure. A verified way of coordinating the work can reduce it.
 
-Dependency, regression, and valid transfer may operate simultaneously through pressure and capacity. These are two distinct mechanical channels, not permission to count the same observed loss twice automatically. Every numerical implementation must include an explicit overlap map and controls against double counting.
+A verified common rule can change both indicators. When its effect is estimated, the same hours saved are counted only once.
 
 
 ### 6.5. Effective Available Capacity
@@ -335,6 +354,8 @@ Assessing changes in available capacity requires identifying who or what carries
 
 Research on critical transitions supports nonlinearity and the possibility of a gradual loss of recoverability before a regime shift. This bridge does not automatically make ATD indicators universal early-warning signals; it supports a narrower proposition: the adaptation threshold should be modeled as a gradient region of changing stability rather than a single fixed boundary.
 
+ATD uses two forms of threshold assessment. The ratio `ρ_ATD = E_CDI_norm / K_cog_norm` indicates how close normalized pressure is to resource capacity. The difference `Gap_effective = CDI_effective − K_effective` shows whether the capacity actually available is sufficient for the way the work is organized.
+
 ```formula-note
 rho_ATD(t) = E_CDI_norm(t) / K_cog_norm(t)
 ```
@@ -347,7 +368,7 @@ Gap_effective(t) = CDI_effective(t) - K_effective(t)
 - `Gap_effective ≈ 0`: the gradient region;
 - `Gap_effective ≤ 0`: the functional gap is closed.
 
-`rho_ATD` provides relative diagnostics of the basic resource position; `Gap_effective` describes difference dynamics in the effective layer. There is no automatic algebraic conversion between them because the denominator of `rho_ATD` refers to normalized `K_cog`, whereas `Gap_effective` uses `K_effective`. Closing the gap does not imply preservation of human agency.
+Near zero, even a small change in conditions can substantially increase the queue length, the cost of verification, or the time to recovery. A nonpositive gap means that the system can handle the class of tasks in question. Participants’ experience and their ability to continue working after the next change require separate assessment. Moving from the relative indicator to the effective gap requires establishing how their scales and mechanisms correspond.
 
 
 Figure 3. Comparing cognitive demand, available capacity, and the adaptation gap.
@@ -369,9 +390,11 @@ flowchart LR
 N_depth_actual ≠ OrchestrationOrder(N)
 ```
 
-`N_depth_actual` describes the actual depth of a particular solution in THM. In ATD, `N` describes the system-level order of coordination of a flow of decisions.
+How does a system gain capacity? One way is to learn to coordinate interdependent decisions. In the instrument example, improving each calibration separately is insufficient. The measurement, the conversion rule, the annotation in the data, and the action to take when a reading falls outside the permissible range all need to be linked.
 
-The permissible bridge is:
+The domain depth examined in THM helps a person establish and verify such coordination. System-level order depends on which relationships participants can maintain in their joint work.
+
+The relationship between domain depth and system-level coordination can be represented as follows.
 
 ```text
 A sustained decline in N_depth_actual
@@ -387,7 +410,9 @@ N is the order of coordinated orchestration
 of a flow of interdependent N−1 decisions.
 ```
 
-A model of order `N` must cover dependencies, maintain coherence, enable predictable implementation, reduce rework, and decompose the outcome back into a flow of `N−1` decisions.
+**Orchestration order `N`** characterizes the ability to maintain dependencies among decisions of order `N−1` and then decompose the overall solution back into actions that can be carried out.
+
+In practice, coordination can be assessed through three outcomes. Interdependent actions remain compatible, the people carrying them out can state in advance what result to expect, and comparable tasks require less rework.
 
 ```formula-note
 Σ Decisions(N) ≠ Decision(N+1)
@@ -420,10 +445,14 @@ F_T(
 )
 ```
 
+This way of working can be considered to have transferred when a new group reproduces the result, explains its grounds, handles a changed case, and reduces rework.
+
 Valid transfer differs from coherent text, a quick answer, imitation of an expert form, scaling up operations of the current order `N`, and approving a completed result without reconstruction.
 
 
 ### 6.10. Ownership and Human Agency
+
+Ownership becomes particularly important when a decision has to be revisited. One participant is the first to notice a new condition, another retains practical knowledge of an alternative approach, and a third can allocate resources for the transition. Human agency allows a participant to bring a local observation back into the shared framing of the problem and see that it is tested.
 
 **Ownership of the decision process** (`ownership`) characterizes which participant or contour actually retains the dependency model, execution process, and verification of the outcome. **Human agency** (`agency`) describes the human capacity to be a source of intention, choice, redirection, and responsibility.
 
@@ -448,11 +477,11 @@ The quality of participation includes well-founded delegation. It appears in the
 
 Descriptions of delegation distinguish substantive operations from the functions of planning, monitoring, and evaluation. Different combinations of these functions may produce similar current output while preserving different opportunities for verification and subsequent restructuring. The mechanisms underlying this distinction are developed in THM §31.
 
-One proposed channel of this influence is the preservation of a reserve of alternatives. In the bridge from THM, this term denotes available ways of solving a problem and grounds for constructing them that may become useful when conditions change. The reserve includes different approaches and partial models; their degree of verification and readiness for use are established separately.
+Differences in judgment create a **reserve of alternatives**. The reserve shows its value when conditions change and at least one approach remains applicable and the system can use it. Nine options that depend on the same faulty assumption can all fail at once.
 
-Its systemic value depends on whether it expands the responses available to change and can be used at an acceptable transition cost. The number of options alone does not determine this value. Several solutions may depend on the same implicit assumption and lose applicability simultaneously. Human agency is considered one source of alternative generation and preservation; work organization and external supports may also support their production and verification.
+The organization of work and external supports also help people retain and test alternatives. Assessing the reserve means establishing who still knows how to use a given approach, whether its rationale can be reconstructed and what switching to it would cost.
 
-Within the reserve, a distinction is made between the diversity of developed options, access to methods for reconstructing and verifying them, and their usefulness under changed conditions. Its adaptive value depends on differences in the grounds of the approaches, access to their carriers, and the feasibility of a transition accounting for the full cost of change. Agency contributes to forming the initial differences, substantively checking them, and bringing suitable alternatives into use.
+Revision begins with adjustments that can be made within the current solution. Once these possibilities are exhausted, there are grounds to reconsider how the problem itself is framed if the expected gain justifies the full cost of the transition. The level at which a solution is revised and the order of orchestration `N` answer different questions.
 
 
 Figure 5. Three ways of distributing ownership of the decision process.
@@ -469,6 +498,8 @@ flowchart TD
 
 ### 6.11. Expanding and Eroding Loops
 
+In the expanding loop, verified transfer frees resources that participants can use to learn more complex work. In the eroding loop, an external contour compensates for the immediate difficulty while participants get progressively less practice in independently framing, checking and revising a solution.
+
 
 Figure 6. The expanding loop: valid transfer increases available capacity.
 
@@ -482,7 +513,9 @@ flowchart LR
 ```
 
 
-The eroding loop describes a proposed reduction in previously available functions. Testing it requires distinguishing failure to acquire a new skill, a short-term decline in independent performance, and a sustained loss of a previously mastered ability. The first case describes a limitation of learning; the second requires assessment of the duration and mechanism of change; the third requires a confirmed decline relative to the baseline. Their possible contributions to subsequent system dynamics are established separately.
+The starting point matters. When a person first completes a task with the help of an IIS, the episode shows what the person and the system achieved together. Establishing a loss of capability requires evidence of what the person could do before and what they can do now.
+
+Observations of the same participant can distinguish three cases. A skill may not yet have developed. A previously learned action may have become temporarily unavailable under overload. Difficulty may also persist after familiar conditions return. Establishing the last of these requires a baseline measurement and a repeat trial in which the person works independently.
 
 Transferring operations to an external contour may improve joint performance and free participants' resources. An eroding transition requires additional conditions: a reduction in necessary practice and verification, loss of available carriers of critical functions, or restricted opportunities for redirection. A decline in human contribution reduces total available capacity to the extent that other participants or the system's organization do not compensate for the corresponding functions.
 
@@ -506,7 +539,9 @@ A transition to a more general problem formulation involves comparing the expect
 
 ### 6.12. Hysteresis and Recoverability
 
-Hysteresis expresses the dependence of recovery on the preceding trajectory of losses in abilities, their carriers, and organizational conditions. In the regime considered here, recovery takes longer than loss: practice, the allocation of roles, and conditions for independent performance must be reestablished. The corresponding intervals are determined for a specific ability and baseline. Recovery from a short-term performance change and recovery of a lost ability are considered separately.
+Restoring a lost practice takes time. It also requires people who can perform it independently and work situations that genuinely call for their participation. Once the load eases, output can therefore recover before people regain the ability to carry a decision through its full cycle. This is how hysteresis manifests itself.
+
+In the regime considered here, recovery takes longer than loss. People have to relearn the actions and restore the roles in which those actions were routinely performed as part of the shared work. The two intervals are compared for a specified capability and a known baseline. A short-term decline in performance is assessed in a separate repeat trial.
 
 ```formula-note
 RecoveryTime(capability, roles, reference norm)
@@ -536,6 +571,8 @@ N → N−1 → N−2
 
 ### 6.14. Classification of Outcomes
 
+The same gap value is compatible with different trajectories. The shortfall may persist, narrow temporarily or close on a sustained basis. Under external ownership, closing the gap sustains the function for as long as the external contour performs the necessary work. When human or shared ownership is preserved, closing the gap also leaves participants able to revise the solution independently.
+
 
 Table 5. ATD's functional and agency-related outcomes.
 
@@ -555,7 +592,7 @@ A decline in human agency with maintained output indicates functional risk to th
 
 **Full reactivity** arises when a reactive mode takes over the overall flow: framing, selection, coordination, verification, and handoff. **Fragmental reactivity** is localized in particular segments, roles, or time windows and may be compensated for by the rest of the system.
 
-This distinction matters diagnostically: the same proportion of rapid decisions has a different meaning when a higher-order control loop is preserved than when reactivity has become the general norm of the flow.
+As long as rapid responses are confined to particular parts of the system, the rest of the system can compensate. When urgency also reaches framing, verification and handoff, the related risks of reactivity, decision degradation and erosion of human agency all increase. For systems with the same proportion of rapid decisions, it therefore matters whether another part of the system can still revise them.
 
 
 ### 6.16. Three Systemic Risks and the Shock Loop
@@ -579,30 +616,32 @@ flowchart LR
     F --> A
 ```
 
+An external shock makes the consequences more visible. Where time reserves, independent checks and alternative ways of working have already disappeared, a failure is harder to contain.
+
 `SDI_obs` is the observable surface of fragility and phase dynamics, not a direct measurement of `Gap_effective`, order `N`, or human agency. Periods of relative stabilization may be followed by pressure accumulation, peak stress, and relief; no fixed universal lag is asserted.
+
+Testing this mechanism in a particular field requires identifying the task, the dependencies, the people or resources that carry the relevant functions, and the observable consequences. The seven questions in §7 address these issues.
 
 
 ## 7. Domain Projections of the Mechanism
 
-For each domain, it is necessary to determine:
+A network of vehicle repair shops uses a shared electronic catalog with an AI assistant. The assistant recommends a spare part from the vehicle model and year of manufacture. Suppose the supplier has changed the connector for part of a production run while retaining the same model designation. The service advisor still places orders quickly. A mechanic discovers the incompatibility during installation, the warehouse handles the return, and the purchasing team asks the supplier for clarification. A single case passes through several departments, each of which sees a different part of it. ATD’s seven questions help reconstruct the case as a whole.
 
-1. what produces `D_cog / CDI_effective`;
-2. what constitutes `K_cog / K_effective`;
-3. what counts as orchestration of order `N`;
-4. who owns the model;
-5. what SysDebt accumulates;
-6. which signals are observable;
-7. where permissible transfer ends.
+1. **What creates demand and pressure?** The original task was to select and install a compatible part. It now also involves checking the variant, passing on the identifying mark, returning the part and arranging a replacement. All these operations contribute to total cognitive demand (`D_cog`). Even if the number of orders stays the same, effective pressure (`CDI_effective`) can rise because resolving each case of uncertain compatibility takes more interdependent actions. Measuring work at a single service desk captures only part of that effort.
 
-**Organization:** a flow of tasks, communications, and dependencies; the owner may be a person, a team, or an external contour; handoff loss, rework, and verification workload are observed.
+2. **What capacity is available?** The network has mechanics, buyers, supply records, sample parts and the catalog. Together they constitute the resource base for the work (`K_cog`). When a part is being selected, what matters is the portion of that capacity actually available at the time (`K_effective`). If the mechanic sees the identifying mark, only the buyer can tell which batches are affected, and every such query waits for one specialist, spare time at other shops makes little difference. Access to a verified batch record where the part is selected can increase available capacity with the same staffing level.
 
-**State system:** policy interconnections and interagency coordination; order `N` is manifested in coordinating decisions across agencies and time horizons.
+3. **What constitutes orchestration of order `N`?** The mechanic identifies the connector type, the buyer establishes where the batch changes, and the warehouse distinguishes the two stock items. Each decision can be correct in isolation. A decision at the next order links them through a common compatibility rule that can in turn be broken down into clear actions at each point. Another shop can test the rule. Does it receive the correct part? Can it detect an exception and trace a discrepancy to the step where it arose? This illustrates how a flow of decisions of order `N−1` is coordinated.
 
-**Education:** the volume of material and its update rate; the main ownership criterion is independent framing, verification, and reconstruction.
+4. **Who owns the decision?** After the first return, the mechanic might simply report that the part did not fit. The mechanic could also record the identifying mark, suggest where the batch may have changed and initiate a check of the rule as a whole. If purchasing verifies the specification, the shops check the replacement and the result changes the recommendation across the network, ownership is distributed among the participants. If only the external IIS holds the rule, proposes options and determines which exception to recognize, the network may continue selecting parts quickly under external functional ownership. The difference becomes apparent with the next exception.
 
-**Science and development:** literature, data, tools, and dependencies; order `N` connects theory, data, implementation, and constraints.
+5. **What debt accumulates?** As long as only a few mechanics know where the batch changes and the shared procedure has no record of it, each shop risks repeating the same sequence from an incorrect order to an inquiry with the supplier. A one-off manual substitution saves that repair. An updated rule with a verifiable basis can reduce future rework. Agreement between two catalogs offers little help if both copy the same supplier record. Checking the physical mark on the part provides an alternative with an independent basis.
 
-Projecting the mechanism does not establish identical causality at every scale. Each domain requires its own adapter and separate calibration.
+6. **Which signals can be observed?** For comparable batches, the network can track the time from intake to correct installation, the return rate, the number of repeat coordination steps and the effort required from warehouse staff. After the catalog is corrected, two distinct points matter. The first is when the shops can once again reliably select the right part under the changed conditions. The second is when the network’s available capacity again covers all current demand, including work arising from earlier errors. Reliable selection may recover before the overall workload comes back into balance. The two observations answer different questions about recovery.
+
+7. **How far does the conclusion apply?** In this network, the hypothesis can be tested across batches and comparable repairs. A rise in returns could also result from defective parts or a change in the mix of orders. There would be grounds to link it specifically to the loss of information about a compatibility condition if errors were concentrated in the affected part of the production run and their frequency changed after a verifiable rule was introduced. A conclusion about another organization, an industry or the economy as a whole would require its own units of observation, data and calibration.
+
+In public administration, the analysis might examine how several agencies coordinate decisions when their deadlines and powers differ. In education, ownership becomes apparent when a learner recognizes a changed condition and independently revises the approach to a problem. In research, as in the example of the two instruments, the question is whether another group can reconstruct the path from the initial observation to the conclusion. Across these settings, the question is **where a change in conditions becomes visible, who can revise the decision and how the outcome of that revision feeds back into the shared work**. The answer guides the choice of observable signals in §8.
 
 
 # Part II. Observable Signals, Retrospective Analysis, and Scenario Application
@@ -616,20 +655,21 @@ Part I defined ATD's resource, effective, orchestration, and agency architecture
 
 ## 8. Signal Diagnostics Method
 
+Consider the repair network from §7 again. A mechanic has discovered an incompatible connector. One such case warrants checking the part. Repeated returns warrant checking how parts are selected. To establish whether the ATD mechanism is involved, we need to trace where the information about the first return went and what changed for the next mechanic. This is the first step from an event to a signal.
+
 
 ### 8.1. What Counts as a Signal
 
-ATD distinguishes four levels.
+The event is a single incompatible part. The symptom is a recurrence of similar returns. An indicator becomes available once the numerator, the basis for comparison and the observation window are specified. One example is the proportion of comparable repairs that resulted in a repeat incorrect order after the incompatibility was first discovered.
 
-- An **event** is a single episode that does not, by itself, reveal the system's regime.
-- A **symptom** is a recurring manifestation across several cycles, nodes, domains, or time windows.
-- An **indicator** is a symptom that can be compared and is linked to a specific component of the mechanism.
-- An **ATD signal** is a set of indicators that change coherently, exhibit a temporal structure, and allow alternative explanations to be tested.
+An ATD signal emerges when several indicators form a sequence that can be tested. Orders are taken more quickly, a single buyer still has to reconstruct the batch information, and returns continue mainly at shops where the mechanic cannot see the outcome of the previous check.
 
-The dramatic character of an individual fact does not increase its evidentiary strength. A broad macroindex likewise does not replace the local unit of observation.
+This sequence suggests a further test. If the problem arises from lost context, access to verified information on which batches are affected should reduce repeat errors when the mix of repairs is comparable.
 
 
 ### 8.2. Map of Diagnostic Channels
+
+A check can begin wherever the work has left a record. Depending on the question, that record might be a return entry, the queue of requests waiting for the buyer or the history of decisions across several repair shops. Table 6 compares these channels of observation.
 
 
 Table 6. Diagnostic channels in Part II.
@@ -646,7 +686,9 @@ Table 6. Diagnostic channels in Part II.
 
 ### 8.3. Connecting a Signal to the Mechanism
 
-Each signal must answer six questions:
+The same observation has other possible explanations. The supplier may have delivered a higher proportion of defective parts. The shops may have started recording returns more accurately. The mix of vehicles serviced may have changed. The explanations can be distinguished by their consequences. Compatibility information helps when the wrong connector has been selected. Physically defective parts require a different response. If reporting improved across all shops at the same time, the change should also appear in categories unaffected by the new connector.
+
+Six questions guide the choice among explanations.
 
 1. Which model component does it approximate?
 2. What is the unit of observation?
@@ -658,9 +700,9 @@ Each signal must answer six questions:
 
 ### 8.4. Temporal Organization and Feedback among the Three Risks
 
-The three systemic risks emerge over different timescales and may reinforce one another. Reactivity affects the organization of current decisions; systemic degradation appears in decision quality and the accumulation of consequences; erosion of agency concerns the preservation of human framing, choice, verification, redirection, and learning. Their temporal order depends on conditions and the architecture of distributed work.
+Different risks become visible at different times. Reactivity can be seen in the checks participants omit today. Degradation of decisions becomes apparent later through repeated errors and the consequences of faulty assumptions. Erosion of human agency shows up when a decision needs revision and it becomes clear who can still notice a change and insist on a check.
 
-A decline in human agency may arise from overload and external substitution, then become a factor in further reactivity and decision degradation. The mechanism involves fewer independent sources of verification, a smaller accessible reserve of alternatives, and fewer opportunities to initiate revision. If these functions are not compensated for, material changes in conditions are detected later, and transition to a suitable solution requires additional expenditure. Such a regime is possible with a functioning external support when the current model loses applicability.
+These processes can reinforce one another. When independent sources of verification disappear, a faulty model stays in use for longer. Dealing with the accumulated consequences takes up time that could have gone into revising the model.
 
 Retention of the previous problem formulation is assessed in relation to the type of change. Resistance to irrelevant interference may support performance. Insufficient response to changes affecting the solution's conditions of applicability indicates constrained adaptation. Revision frequency alone does not establish preservation or erosion of agency.
 
@@ -685,9 +727,11 @@ The diagram shows directions of mutual reinforcement among the three risks. Thei
 
 ### 8.5. Measurement Discipline
 
-**Comparison with alternative explanations.** Systemic risk and polycrisis serve as bridges between levels, structural-demographic theory as an independent alternative causal model, and planetary boundaries as an external source of pressure. Comparison must test ATD's additional explanatory power after accounting for these causes, rather than relabeling their signals as evidence for ATD.
+At the organizational level, a sequence of this kind can be reconstructed from records of the work. At the national level, external shocks, economic conditions, institutional arrangements and changes in reporting all exert influences of their own.
 
-A signal does not become a measurement of a latent construct merely because it follows the expected direction of a relationship. Each inference must specify:
+Comparisons across systems take into account general mechanisms of systemic risk and polycrisis, causes described by structural-demographic theory, and pressures from environmental change expressed in terms of planetary boundaries.
+
+ATD would offer additional explanatory power if differences in workload, debt and available capacity helped explain why systems responded differently to comparable exposures. The following features are recorded for that comparison.
 
 - the unit of observation;
 - the time window;
@@ -698,34 +742,44 @@ A signal does not become a measurement of a latent construct merely because it f
 - its `observed / reconstructed / latent / synthetic` status;
 - the condition for stopping interpretation.
 
-Operationalization of order `N`, ownership, independent reconstruction, and recoverability is specified in appendix P11g8 and serves as a protocol for future pilots, rather than an already completed large-scale measurement.
+Appendix P11g8 describes procedures for measuring order `N`, ownership, independent reconstruction and recoverability in a field test.
+
+The analysis that follows therefore distinguishes an observed event, an indicator constructed from data, a hypothesized state of the system and the result of a scenario calculation. That distinction determines which question each series can answer.
 
 
 ## 9. Current Empirical Position
 
+The parts of the ATD mechanism most directly open to observation occur in the work itself. We can measure how long it takes to return to an interrupted task, what gets lost at handoff, who has to assemble the information again and how many corrections follow the initial result. At these points, studies support the mechanism by which additional costs arise.
+
 
 ### 9.1. Local Mechanisms and Product–Process Traces
 
-The strongest support concerns interruptions, context recovery, the coordination tax, weak handoffs, rework, and the effects of structuring interventions. This layer supports the plausibility of ATD's proximal mechanisms and the feasibility of measuring them in pilots.
+These costs can be observed when work is interrupted, context is lost or coordination has to be repeated. One way to test an intervention is to check whether the costs decline after a change in how a task is handed off or resumed.
+
+A system-level inference raises a further question. How heavily is this work concentrated among particular participants, and what does an average conceal?
 
 
 ### 9.2. P04: The Heavy Tail of Event Load
 
-A bounded email telemetry dataset covered 986 nodes over 504 days: 18 complete 28-day windows. The top decile, identified separately in each window, accounted on average for 51.6% of recorded email touchpoints; its members' average load was approximately 5.14 times the average across nodes. When the full 504-day core was aggregated, the top decile accounted for 46.9% of touchpoints, with a corresponding multiplier of 4.67. A separately identified group of 89 persistent tail participants accounted for 43.7% of touchpoints in the full core.
+The email network study followed 986 nodes over 504 days. In each of 18 windows of 28 days, the top 10% of participants were identified separately by their number of email interactions. On average, this group accounted for 51.6% of interactions, and the load per member was about 5.14 times the network mean. When all 504 days are pooled before the top decile is identified, its share is 46.9% of contacts and the multiplier is 4.67.
 
-The network average understates the number of email interactions among the busiest participants. The size of that difference depends on the observation window and how the top decile is selected. Estimating the total coordination load at decision centers also requires observations from other work channels.
+The difference reflects two distinct measures. One identifies the busiest participants in each window, the other the busiest over the full period. Membership of the top group changed over time, although 89 persistently high-load nodes accounted for 43.7% of contacts over the full period.
 
 
 ### 9.3. P05: Comparing Load Slices and Specific Decision-Center Contexts
 
-Repeated slices of one email telemetry dataset retained a similar magnitude of concentration: approximately 5.1 times the average for a fixed top decile and approximately 4.2 for the active top decile. Rank agreement across these slices ranged from `rho ≈ 0.833–0.979`; it describes measurement stability on a shared data basis, not independent replication. In a separate IETF role context, WG Chairs' load was approximately 4.2 times the average in one window and approximately 3.5 in another. In a separate dataset of AI-agent pull requests, approximately 20% of episodes generated 69% of human review.
+Repeated analyses of the same email telemetry dataset showed a similar degree of concentration. The load was about 5.1 times the mean for the fixed top decile and about 4.2 times the mean for the active top decile. Rank correlations across these data slices fell in the range `rho ≈ 0.833–0.979`. This agreement shows how stable the measurement was within a shared dataset. It does not constitute independent replication.
 
-Work is concentrated in each of these settings. The unit of observation is a participant in the email data, an organizational role in the IETF, and an individual change request in code review. The magnitude of concentration therefore has a different interpretation in each dataset. Estimating the causal effect of automation would require comparing reviews of comparable code changes prepared in different ways.
+Concentration also appears when work is organized differently. In two observation windows for IETF working groups, the chairs’ workload was about 4.2 and 3.5 times the mean, respectively. In a separate dataset of pull requests prepared by AI agents, about 20% of the requests accounted for 69% of the human review workload.
+
+The first comparison concerns roles, the second individual review episodes. Together they indicate **where to look for a constraint**. The system-wide average processing speed can conceal a queue among the people who check difficult cases. The numerical factor for a particular setting must be measured there. The causal contribution of automation can be assessed by comparing reviews of similar code changes prepared in different ways.
 
 
 ### 9.4. P07c: CWCI as an Analytical Composite
 
-The retrospective P07c construction includes 654 rows, 45 series, 8 families, and 648 observations; six HSE values are interpolated and explicitly marked. The median of five weighting schemes gives the central estimate. The COVID adjustment applies only to 2020–2022; 2023–2024 remain the observed persistent residual.
+To examine longer-term consequences, ATD uses CWCI, a composite indicator of adverse outcomes related to human work capacity.
+
+The historical dataset contains 654 rows, 45 series and 8 families, with 648 observed values. Six HSE values were interpolated and are explicitly marked. The central estimate is the median across five weighting schemes. The COVID adjustment applies only to 2020–2022. The values for 2023–2024 are retained as the observed persistent residual.
 
 
 Table 7. Central CWCI values.
@@ -740,7 +794,7 @@ Table 7. Central CWCI values.
 | 2024 | 114.0 | 114.0 |
 | 2025 | 110.7 | 110.7 |
 
-All seven components of the annual index extension are available for 2025. Five ONS values cover the United Kingdom in calendar year 2025. Two HSE values cover Great Britain in 2025/26 and are assigned to the starting year. Using the same weights and normalization for both years, CWCI fell by 3.30 points. HSE classifies the year-on-year change in each of its two measures as statistically non-significant.
+With the same normalization and weights, the index fell **from 114.0 in 2024 to 110.7 in 2025**. This annual extension comprises five ONS indicators for the United Kingdom and two HSE indicators covering England, Scotland and Wales in the 2025/26 reporting period. The annual change in each of the two HSE indicators did not reach statistical significance. The composite series declined by 3.30 points, indicating a shift toward less impairment on this scale. HSE values are assigned to the year in which the reporting period begins. The series cannot establish what share of the change is attributable to work organization, AI adoption or other conditions.
 
 ![Annual CWCI](resources/figures/CWCI-observed.en.svg)
 
@@ -748,22 +802,26 @@ CWCI is a macro-level proxy for the resultant state of human work capacity, not 
 
 ### 9.5. P08: SDI_obs and Phase Dynamics
 
-`SDI_obs` is constructed from the WUI, GEPU, and GPR channels, using a 1997–2019 baseline and a P75 threshold. Central values were 56.3 in 2019, 53.7 in 2020, 61.3 in 2022, 41.0 in 2023, 39.9 in 2024, and 91.6 in 2025. The identified phases are 2001–2003, 2016, 2018–2020, and 2022–2025.
+The external pressure index `SDI_obs` combines the WUI and GEPU uncertainty series with the GPR series for geopolitical risk. In the reference series, with a 1997–2019 baseline and a threshold at the 75th percentile, the index was 56.3 in 2019, 53.7 in 2020, 61.3 in 2022, 41.0 in 2023, 39.9 in 2024 and 91.6 in 2025. Periods of elevated pressure occurred in 2001–2003, 2016, 2018–2020 and 2022–2025. In the data slice from these same series used for calibration in §9.6, the last two values were 39.8 and 91.7 points. Both data slices show that external pressure rose in the year CWCI fell.
 
-The `SDI_obs` series shows periods of elevated external pressure of differing duration. Their recurrence, their relationship to the adaptation gap, and the lag in the system’s response require separate tests on comparable series.
+Read together, the two indicators show that external conditions can become markedly more demanding in the same year that the observed indicator of work capacity improves. The model therefore allows for a reserve of capacity, temporary compensation and delayed consequences. Determining which mechanism operated in a particular year requires additional evidence.
 
 
 ### 9.6. Historical Calibration and Temporal Validation
 
-Historical calibration connects the reconstructed functional gap to the composite CWCI indicator of adverse outcomes and the SDI_obs external-pressure index. Over the comparable 2009–2024 interval, the coefficient of determination is R² = 0.904 and the root mean squared error is RMSE = 1.884. These measures describe agreement with the historical series used.
+The historical calibration relates the reconstructed gap to CWCI and external pressure. Over 2009–2024, the fit to the historical series gives `R² = 0.904` and a root mean square error of 1.884 CWCI points.
+
+A more demanding question is what the model could have estimated if the data had ended earlier.
 
 For temporal validation, the model is estimated sequentially on data ending in 2016–2023. In each run, normalization and reconstruction of input series use only the portion of data available before that cutoff. Unknown future external pressure and support and erosion drivers are held at their last levels; CDI is continued from preceding reference values.
 
-Across eight one-year checks, RMSE is 3.680; across six three-year checks, it is 3.661. By comparison, carrying forward the last observation yields 4.179 and 6.580, respectively, while extending the five-year trend yields 4.099 and 5.437. The three-year estimate has a mean bias of −2.926 CWCI points. Error magnitude, direction, and the number of checks are considered together.
+Across eight successive one-year-ahead tests, the model's error was 3.680 points, compared with 4.179 from carrying the last observation forward. Across six three-year-ahead tests, the corresponding errors were 3.661 and 6.580. Extrapolating the five-year trend gave errors of 4.099 and 5.437, respectively. At the three-year horizon the model underestimated CWCI by an average of 2.926 points.
 
-Retrospective validation uses a single vintage of the historical series. It can include statistical revisions unavailable at the forecast origin. The model specification is also retrospective. Prospective validation compares a dated calculation with observations that became available later.
+These results come from a single vintage of the historical statistics, which may include later revisions. They provide a basis for tracking a dated forecast against subsequent observations. The model specification was also chosen retrospectively.
 
 The historical layer uses the calibration coefficients. In the control calculation with simultaneous adoption, refitting the coefficients changes Gap by at most approximately 0.0143 points through 2100 and leaves closure years unchanged. Section 12.3 examines sensitivity to the pace of adoption separately.
+
+A separate question is how the trajectory itself took shape.
 
 
 Table 8. Roles of the main analytical passes in the evidentiary framework.
@@ -781,27 +839,31 @@ Table 8. Roles of the main analytical passes in the evidentiary framework.
 
 ## 10. Retrospective Analysis of Systemic Lag
 
+The cost of gaining access to knowledge began to fall long before generative AI appeared. Search tools, digital archives and the ability to copy material put within quick reach solutions that had once taken hours to work out independently.
+
 
 ### 10.1. Long-Term Growth of Digital Pressure
 
 Growth of the digital flow is not reducible to increasing data volume. It includes faster updates, active connectivity, replication, coordination demand, and the need to verify an increasing number of external results. Migration of older content increases accessibility but carries less weight as new semantic pressure than native creation and active changes in working models.
 
+People could use the time they saved in two ways. They could examine the grounds for a solution and learn to take on more complex work. They could also move straight to the next urgent task once they had a usable result. Which practice takes hold depends in part on what the setting rewards and on the conditions under which it treats a task as solved.
+
 
 ### 10.2. Falling Access Costs and Changing Relative Benefits
 
-During the 2000s, the costs of external search, storage, copying, and retrieval declined. This expanded opportunities while changing the relative benefits of internal learning and external reuse. External access could accelerate expanding adaptation when its results were incorporated into a strong model, or produce an eroding branch when artifact coherence substituted for internal ownership.
+Even searching for a ready-made solution often left some work for the person learning to use it. They had to frame a query, compare several answers and adapt the one they chose to their circumstances. A generative system can also do this part, delivering a coherent answer already tailored to the user's context.
 
-GPT and subsequent generative systems do not create this mechanism from scratch. They further reduce the costs of search, selection, synthesis, and initial adaptation, while increasing the potential flow of outputs, verification costs, and the risk of post hoc reconstruction.
+The immediate gain shows up in completion time. The consequences for independent ownership become apparent in a later episode, when conditions change and someone has to recognize that a plausible answer no longer fits. If the work requires this check, an IIS can help people master more complex decisions. If receiving an answer is enough for the task to be accepted, other demands can easily take precedence over reconstructing the solution. A growing flow of ready-made answers also increases the amount of verification required.
 
 
 ### 10.3. Central Temporal Parameterization
 
-In the central parameterization, intensification of the erosion driver is placed around 2020. In temporal validation, alternatives centered on 2018, 2020, and 2022 produce similar one-year errors: approximately 3.675, 3.680, and 3.685 CWCI points. The transition location therefore remains a testable temporal assumption. Refining it requires observations capable of distinguishing these alternatives and a separate comparison of erosion mechanisms.
+The retrospective series offers little precision about when this practice changed. The central parameterization places the intensification of the erosion mechanism around 2020. Setting the midpoint at 2018, 2020 or 2022 gives one-year errors of about 3.675, 3.680 and 3.685 CWCI points, respectively. These differences are too small to date the turning point with confidence.
 
 
 ### 10.4. Comparing CWCI and SDI_obs Dynamics
 
-The series examined shows a positive association between levels of the resultant human outcome vector and the observed shock surface. This association weakens markedly after detrending and conversion to changes. Testing several time shifts identifies neither a single stable lag nor a causal direction.
+A similar limitation appears in the comparison between CWCI and `SDI_obs`. The positive association between their levels weakens markedly after detrending and when the series are expressed as annual changes. The historical series is consistent with strain accumulating and surfacing later, while leaving the length of the delay open. Comparing time shifts also leaves the direction of causation open.
 
 Phases of relative stabilization, accumulation, peak stress, and relief remain an interpretation of the model requiring separate testing that accounts for external shocks, debt, capacity margins, and institutional responses.
 
@@ -810,13 +872,13 @@ Phases of relative stabilization, accumulation, peak stress, and relief remain a
 
 ### 10.5. Cohort replacement and the ability to sustain a change of course independently
 
-When demands are high, people can simplify a decision at work by taking the next step and putting off checks on its conditions and consequences. If this repeatedly brings success during school and early working life, it may shape what counts as a sufficient solution. A student earns credit for a suitable answer. An employee closes a case by following a ready-made procedure. Both can succeed without finding out which change in conditions would invalidate their answer. When pressure eases, more time becomes available, but the familiar standard for a completed decision may persist.
+A longer lag may arise as one generation succeeds another. When tasks are densely packed, people can temporarily reduce the complexity of the solution they hold in mind and carry out the next action. If this approach regularly succeeds during education and early professional life, it may become their usual standard for deciding when they have done enough. A lighter workload then frees up time, but people may still see little reason to revisit the grounds for an answer that was accepted and worked.
 
-This matters after a change of course is already under way. The new practice takes effort today, while its benefits lie in the future. To continue when urgent tasks compete for attention, a person must keep track of the link between today's choice and its delayed outcome. ATD proposes that as the average complexity of decisions people make independently declines within a cohort, more participants need external motivation to sustain that effort.
+For a change of course, this matters especially **after the transition has begun**. People can take the first step on instruction. Sustaining a new practice while urgent work competes for their attention requires them to act for a result that still lies ahead.
 
-In the world population projection, Generation Z and Generation Alpha together account for 51.8% of people aged 15–64 in 2034. The scenario calculation weights each cohort separately by its size and the conditions in which its members developed their usual decision practices. Under the central assumption linking that experience to subsequent behavior, the share requiring external motivation to sustain a change of course first exceeds half in **2037**. Moderate variation in this assumption gives a window of **2034–2041**.
+In the demographic projection, generations Z and Alpha account for **51.8% of people aged 15–64 in 2034**. The behavioral calculation combines cohort sizes with an assumption linking formative conditions to the average complexity of working decisions people can sustain independently. With the central parameters, the share needing external motivation to sustain a change of course first exceeds half in **2037**. Moderate changes to the assumptions give a window of **2034–2041**. Individuals within each cohort differ. The demographic share determines the cohort's weight in the calculation. The link between experience and behavior remains a model assumption.
 
-The change can become visible later in joint work. An experienced colleague notices that conditions have changed, calls for a fresh check, and helps the team preserve decision quality. While that colleague is present, the team's result reveals little about whether another participant would revisit the decision independently. With partial help from older colleagues, the corresponding threshold in joint work occurs in **2044**. The seven-year difference indicates how much later the shortfall in independent support becomes visible under this assumption.
+A senior colleague can sustain the quality of joint work for a time by noticing a change, insisting on verification and connecting today's action with its eventual outcome. With that support the team can still do the work, although some members would no longer return to the check on their own. In the variant with partial mentoring support, the corresponding threshold becomes visible in joint work in **2044**, seven years after the central individual threshold. This distinguishes three events: a change in population composition, a change in the capacity to sustain a course on one's own initiative, and the later appearance of that change in team performance. Figure 8a shows how they relate. Appendix G gives the calculation.
 
 ![Generation Z and Alpha shares and the scenario threshold for independent support](resources/figures/ATD-cohort-course.en.png)
 
@@ -825,12 +887,14 @@ The change can become visible later in joint work. An experienced colleague noti
 
 ## 11. From Retrospective Analysis to Four Ownership Architectures
 
+The retrospective analysis explains why similar gains in output can lead to different outcomes. The number of IISs in use tells us something about how widely the technology has spread. To understand how the system's capacity to solve problems is changing, we need to establish who now frames the problem, who sees the conditions that matter, who coordinates dependencies, and who can still revise the decision. The four scenarios start from the same state in 2025 and give different answers to these questions.
+
 Sociotechnical transitions theory makes it possible to describe compensation not only as a local choice of tool but also as the possible establishment of a new regime. If infrastructure, norms, and role allocation systematically transfer model construction and decision orchestration to an IIS, technically successful compensation may become a self-sustaining architecture even as independent human reconstruction declines.
 
 
 ### 11.1. Independent Scenario Axes
 
-A scenario is defined not by a single level of “adaptive capacity” but by a combination of axes:
+The following characteristics of the system are tracked in each of the four possible trajectories so that the trajectories can be compared.
 
 - the position of `CDI_effective` relative to `K_effective`;
 - the available orchestration order;
@@ -845,6 +909,8 @@ An additional axis is the system's ability to revise a decision when material co
 
 
 ### 11.2. Four Canonical Trajectories
+
+Under **human ownership**, external tools support search, calculation and verification, while people learn to coordinate higher-order decisions. Under **shared ownership**, the IIS maintains part of the model, while people can reconstruct the grounds for a result, give substantive reasons for rejecting it and redirect the work. When **decision ownership is transferred to the IIS**, the external system coordinates increasingly complex decisions, while people may have fewer opportunities for independent practice. Finally, when **technology diffuses without an increase in orchestration order**, more operations can be completed faster, but coordination of the dependencies between them remains at the same level.
 
 
 Figure 9. Four trajectories of ownership distribution and development of orchestration ability.
@@ -862,11 +928,11 @@ flowchart TD
     D --> DO["The functional gap does not close"]
 ```
 
-`N+2` and `N+3` are phases of the same four trajectories, not additional scenarios.
+The steps `N+2` and `N+3` designate later phases of development within these scenarios.
 
 ### 11.3. Criterion for Valid Scenario Success
 
-A scenario outcome is assessed through the functional gap, ownership, human agency, external dependency, and the ability to continue working after conditions change.
+The assessment starts with demand relative to capacity. The next question is how the system behaves outside familiar circumstances. Two tests help distinguish the possibilities. The first restricts access to an external support and examines which functions participants can reconstruct. In the second, the support works as usual, but a material condition of the task changes. This test examines whether participants detect the change, have genuinely different approaches available and can afford to switch to one of them.
 
 Initial closure means the first interval of five consecutive years with Gap_effective ≤ 0. Sustained closure means maintaining this state from the specified year to the end of the defined calculation horizon. When conditions change, reopening of the gap, its duration, and accumulated functional losses are recorded separately.
 
@@ -874,7 +940,9 @@ Recovery of decision quality is determined by fit to the new conditions. It may 
 
 The functional experiment tests change detection, evaluation of alternatives, and initiation of revision. The system first uses available improvements within the current approach; it moves to a higher level of problem formulation when the expected gain justifies the full cost and the necessary resources are available. Revision level and orchestration order N describe different properties of a solution.
 
-Scenario testing includes preserved functions, their decline, external compensation, absence of a reserve, duplicate options, and constrained transition resources. When functions, resources, and available alternatives are equal, changing the owner's label alone does not change the calculated result.
+The scenario tests cover functions that are retained or impaired, external compensation, an absent reserve, duplicate options and limited resources for making a transition.
+
+The ownership label by itself contributes nothing to the calculation. The results diverge when the available functions, resources or reserve of alternatives differ.
 
 
 ### 11.4. Observation Model
@@ -887,22 +955,30 @@ Comparison with subsequent observations uses a common measurement scale. Changes
 
 The complete annual CWCI fell from 114.00 in 2024 to 110.70 in 2025, based on the data available on 19 November 2026. The 2026–2030 CWCI scenarios use the 2025 value as their starting point.
 
-The two simulated conditions assume equal answer quality and the same background checks. They differ only for new adoptions after 2025. In one condition, the person takes a ready-made solution. In the other, the person selects and adapts it. Selection and adaptation are assumed to use 25% of the gross local workload relief from AI and to yield sufficient understanding in 50% of adoptions that would otherwise remain unassimilated. Both fractions are scenario parameters. Debt accumulates at adoption and its contribution to modeled CWCI becomes visible after one or two years. Both conditions use fixed historical calibration coefficients and hold SDI at its 2025 level.
+A separate experiment shows why even short-term CWCI and accumulated debt can move differently. Given answers of equal quality, one participant receives a ready-made solution while another selects and adapts a solution independently. For new adoptions after 2025, independent adaptation uses 25% of the local workload relief and produces sufficient understanding in 50% of the new adoptions that would otherwise have proceeded without mastery. These are assumptions of the experiment. Debt arises at adoption and contributes to CWCI after one or two years. Both variants hold the historical calibration coefficients fixed and keep SDI at its 2025 level.
 
-Under AI diffusion without a higher order of orchestration, a one-year lag gives a 2030 CWCI of 116.71 with a ready-made answer and 116.51 with independent adaptation. With a two-year lag, the values are 116.69 and 116.49. The modeled debt stocks reach 3.94 and 3.84, respectively, under either lag. In the other three scenarios, ready-made answers also produce more debt while yielding a lower CWCI in 2030. The annual change in CWCI alone therefore cannot identify the debt stock or establish the effect of AI.
+When technology diffuses without an increase in orchestration order and the delay is one year, the ready-made answer gives a CWCI of **116.71** in 2030, compared with **116.51** for independent adaptation. With a two-year delay, the values are **116.69** and **116.49**. Under either delay, the corresponding stocks of debt reach **3.94** and **3.84** model points. In each of the other three scenarios, the ready-made answer also leaves more debt, although it yields a lower CWCI in 2030. The immediate relief becomes visible before its cost at the next change in conditions. Assessing the trajectory therefore requires tracking both the current result and whether the system retains the ability to produce it.
 
 ![Ready-made solutions and adaptation](resources/figures/CWCI-scenarios.en.svg)
 
 
 ## 12. Scenario Forecast
 
+An organization can formally adopt a new practice in a day. Moving a substantial share of actual work to that practice takes training, access to tools, changes in procedure and experience across several cycles of solving problems. Norm consolidation can take longer. The norm is established when people continue to use the new practice under deadline pressure. The scenario calculation treats these processes separately.
+
 
 ### 12.1. The Forecast as a Map of Conditions
 
-The four scenarios start from a common state in 2025. Each group of tasks follows a particular architecture of ownership, transfer and dependency, but the date when work moves to new practices varies. Until adoption, work follows the common trajectory. Each group carries its prevailing demand, capacity and accumulated debt into the transition. Higher-order coordination develops with experience. The historical P11f10b coefficients and the order bounds from `N−2` to `N+3` are retained.
+Each group that makes the transition inherits its existing demand, capacity and debt. The remaining work continues along the common trajectory. This links the present state to the eventual outcome through changes in how the work is actually done.
+
+In the central calculation, half the work moves to new practices within five years. In each adopting group the new norm reaches half consolidation seven years after that group's own transition. By 2030, adoption therefore reaches 50%, while the weighted degree of consolidation across all work is about 10.4%. All groups use the same historical calibration coefficients and the same bounds on order, from `N−2` to `N+3`.
 
 
 ### 12.2. Central Results of the Four Trajectories
+
+Initial closure starts in the first of five consecutive years with a nonpositive `Gap_effective`. For sustained closure, this condition must hold through the end of the calculation, here through 2100 inclusive. The distinction matters especially under external ownership.
+
+In Figure 10 the short dashed line extends recent demand and capacity dynamics through 2030. On the central continuation, the gap grows from about 5.64 to 10.23 points. For the share of work that continues under earlier practices beyond that horizon, the model assumes conditional saturation at a limit of about 19.42 points. The colored lines show how the four architectures gradually displace this common trajectory.
 
 
 Table 9. Four trajectories with gradual adoption of new practices. Initial closure starts in the first of five consecutive years with `Gap ≤ 0`. Sustained closure persists through 2100 inclusive.
@@ -923,9 +999,9 @@ Figure 10. Gradual adoption of new practices in four scenarios. Colored lines co
 
 ### 12.3. Robust Results
 
-In the central specification, capacity continues to cover demand through 2100 under human ownership from 2054 and under shared ownership from 2055. Under external IIS ownership, capacity covers demand from 2060 through 2094 inclusive. The deficit reappears in 2095. Under diffusion without a higher orchestration order the gap stays positive in every model year.
+Under human and shared ownership in the central calculation, the system develops a higher order of coordination in time to build a capacity reserve by the end of the period. Under external ownership, technical compensation also allows the gap to close. From 2095 onward, however, demand again exceeds available capacity. Where technology diffusion is the only change, the gains in individual operations remain insufficient to cover total demand throughout the calculation period.
 
-The pace of adoption changes the timing of closure. Across combinations of 3, 5 or 8 years for half the work to transition and 3, 7 or 12 years for half of the norm to take hold, the first five-year closure begins in 2049–2061 under human ownership and in 2050–2062 under shared ownership. Under external ownership, seven of the nine parameter combinations produce a five-year closure, beginning in 2054–2069. Diffusion alone produces none.
+The pace of adoption shifts these dates. Across combinations in which half the work moves to new practices in 3, 5 or 8 years and the norm reaches half consolidation in 3, 7 or 12 years, initial closure begins in 2049–2061 under human ownership and in 2050–2062 under shared ownership. Under external ownership, seven of the nine combinations reach initial closure, beginning in 2054–2069. With technology diffusion alone, none does. These dates describe outcomes under the specified scenario conditions.
 
 The experiment involving changed conditions demonstrates a separate mechanism of functional risk. With detection, evaluation, and revision-initiation functions preserved, the approach is restructured in two calculation steps. Sufficient external compensation produces a comparable result. Without an accessible reserve, recovery takes nine steps; duplicate options do not replace distinct approaches. Reduced functions without compensation, prohibition of the necessary revision level, or insufficient resources may sustain the mismatch to the end of the interval examined.
 
@@ -934,13 +1010,13 @@ A reserve incurs costs even in a stable environment. Its contribution is assesse
 
 ### 12.4. The Conditional Result of External IIS Ownership
 
-In the P11f10d structural calculation all work switches at once. Under external ownership of orchestration, technical closure is possible in this calculation even with near-total erosion of human agency. Sustained closure occurs in 73.4% of the P11f10d ensemble runs. The gradual-adoption analysis reports central annual trajectories in §12.2 and sensitivity to nine combinations of adoption and consolidation times in §12.3.
+Why does technically feasible stabilization under external ownership pose a strategic risk? While the IIS is successfully coordinating the work, the number of people able to recognize independently that a solution no longer fits, test a different approach and carry out the transition may fall. The dependency becomes visible just when revision has become more costly.
 
-P11g0a examines the sensitivity of the simultaneous-adoption scenario to specific changes in the architecture.
+In a separate structural test with simultaneous adoption, sustained closure occurs in 73.4% of runs in the control ensemble. When conservative assumptions about independent carriers of the solution, dependency, maturation of higher-order coordination and the rebound in complexity apply together, the share is 0.3%. These percentages describe the set of model runs. They show how sensitive the outcome is to the way the system is organized. Table 10 shows the contribution of the individual assumptions.
 
-In a separate experiment with simultaneous adoption, conditions change in 2055 after initial closure in 2049. When critical functions are preserved or sufficiently compensated externally, the gap reopens for two years and then remains closed from 2057. When functions decline without compensation, it stays open through 2100.
+The distinction can be traced through a specific change in conditions. In a separate experiment with simultaneous adoption, the gap first closes in 2049 and conditions change in 2055. If critical functions are retained or adequately compensated for externally, the gap reopens for two years and then stays closed from 2057 onward. If those functions have been lost and no one can supply them, the gap remains open through 2100.
 
-The difference arises while the external IIS is operational: the fit between the solution and conditions changes, followed by the possibility of revising the solution. These years result from the specified scenario perturbation. The P11f10d ensemble and the changed-conditions experiment answer different questions and are considered separately.
+The IIS continues to operate in this experiment. Losses arise because the earlier solution no longer fits the environment and the system lacks the capacity to revise it. The structural test examines sensitivity to the way the system is organized. The experiment with changed conditions tests whether a solution already in use can be revised.
 
 
 Table 10. Sustained closure under external IIS ownership in the P11f10d structural test with simultaneous adoption.
@@ -966,11 +1042,11 @@ Figure 12. Share of runs with sustained closure of the functional gap under diff
 
 Under external IIS ownership, the functional gap can close even when human agency has substantially eroded. Whether closure lasts depends on the number of independent carriers of the solution, the cost of dependence on the IIS, the cost of verification, the time required to master higher-order coordination, and the rebound in complexity after the initial relief.
 
-Relying on external IIS ownership as the sole support poses a strategic risk. While the existing solution continues to work, fewer people may retain the ability to detect a change in conditions, test another approach, and switch to it. If people lack these capabilities by the time the solution needs revision, recovery depends on whether the IIS can supply them. In the calculation without such compensation, the gap remains open even when the IIS is working.
+If too few independent carriers remain when revision becomes necessary, the outcome depends on which functions the external system can supply. As long as output holds up, the loss of the ability to recognize and correct an error can go unnoticed for a long time.
 
 ### 12.5. Trajectory Monitoring
 
-Trajectory monitoring covers current results and a set of separately assessed features. Their interrelationships are considered when comparing tasks, conditions, and observation periods.
+Three questions matter when observing the actual trajectory. What can the system accomplish today? Who will be able to explain and change the decision tomorrow? How much time and what resources will be needed if familiar conditions no longer hold?
 
 - rework and the number of revision cycles;
 - context handoff loss and recovery cost;
@@ -1006,7 +1082,9 @@ Here, D and K denote effective demand and available capacity on the same scale a
 
 **Model history and forecast evaluation.** The ATD monitoring plan calls for monthly comparisons of new data with saved calculations, alongside the current calculation, dated snapshots, and a log of refinements. Each change entry connects new grounds to a formula, parameter, or measurement method and its test results. A historical snapshot preserves the model and data used when it was created.
 
-Data availability is checked monthly. Updating a series creates a new calculation; changing a mechanism or formula creates a new model version. Comparing versions on identical data shows the effect of refinement. Comparing forecasts saved in advance with subsequent observations shows changes in predictive accuracy. For each horizon, observation count, error, interval coverage, and interval width are recorded; retrospective tests are retained as a separate series.
+Monthly monitoring compares subsequent observations with the dated calculation. Changes to a formula are also tested on earlier data. For each horizon, the record includes the number of observations, the error, and the coverage and width of the forecast band. Retrospective tests are recorded separately.
+
+Information on rework, independent carriers, verification and revision provides something a single curve cannot show: how the result was achieved and whether that way of achieving it will survive the next change in conditions.
 
 
 Figure 13. Measuring functional outcomes, decision ownership, and the long-term robustness of a scenario trajectory.
@@ -1038,9 +1116,9 @@ The remaining share `1 − F(t)` follows the common trajectory. Beyond 2030 the 
 
 Historical calibration, temporal validation, the functional experiment, and the dated continuation of current dynamics have separate computational bases. Detection, evaluation, revision-initiation, reserve-maintenance, and transition-cost coefficients in the functional experiment specify testable scenario conditions. They are not estimated from historical CWCI and CDI.
 
-The extended calculation adds losses from solution inapplicability and actual adaptation expenditure to baseline Gap. The baseline capacity trajectory is specified separately; additional applicability error is not automatically fed back into the baseline systematization-debt equation. This relationship defines the scope of the experiment performed.
+The extended calculation adds losses from a solution's loss of applicability and the actual costs of adaptation to the baseline Gap. The baseline capacity trajectory is specified separately. The additional applicability error does not automatically feed back into the baseline equation for systematization debt.
 
-[Five-year closure](#five-year-closure) starts in the first of five consecutive years in which the gap remains nonpositive. For [sustained closure](#sustained-closure), the gap must remain nonpositive through the end of the calculation horizon H, inclusive. The functional experiment uses a separate recovery criterion following a change in conditions: the loss of applicability of the solution must be below 0.25 model points for three consecutive steps. In studies with participants, the [independent reconstruction test](#p11g85-independent-reconstruction-test) examines whether a person can reconstruct the decision and transfer it to a changed task. The [recoverability test](#p11g86-recoverability-and-external-dependency) shows how to measure the time, quality, and cost of revision when conditions change.
+[Five-year closure](#five-year-closure) starts in the first of five consecutive years in which the gap is nonpositive. For [sustained closure](#sustained-closure), the gap must remain nonpositive through the end of the calculation horizon H, inclusive. The functional experiment has a separate recovery criterion following a change in conditions: losses due to diminished applicability of the solution must stay **strictly below 0.25 model points for three consecutive steps**. The system may find a suitable solution while its total capacity is still insufficient for the accumulated workload. The reverse sequence is also possible: the backlog has shrunk while participants continue to apply a rule that no longer fits. The calculation therefore tracks the time to detect the change, the time to restore applicability, the duration of the reopened gap, cumulative losses and the full cost of the transition separately. In studies with participants, the [independent reconstruction test](#p11g85-independent-reconstruction-test) examines whether a person can reconstruct the decision and transfer it to a changed task. The [recoverability test](#p11g86-recoverability-and-external-dependency) shows how to measure the time, quality and cost of revision when conditions change.
 
 The four baseline scenarios can be reproduced from the [N+3 recurrence equations](#p11g73-exact-n3-recurrence-equations), [scenario coefficients](#p11g74-parameters-of-the-four-scenarios), and [central-run and ensemble parameters](#p11g75-central-run-and-ensemble). [Table 9 in §12.2](#122-central-results-of-the-four-trajectories) compares the results. The corresponding monitoring snapshot specifies the conditions of the functional experiment and the short-term continuation of current dynamics.
 
