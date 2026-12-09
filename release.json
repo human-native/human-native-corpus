@@ -1,0 +1,3497 @@
+{
+  "edition": "corpus-2026-12-09",
+  "date": "2026-12-09",
+  "publisher": "Human-Native Corpus",
+  "repository": "https://github.com/human-native/human-native-corpus",
+  "works": [
+    {
+      "doi": "10.5281/zenodo.24990899",
+      "series_doi": "10.5281/zenodo.24990898",
+      "metadata": {
+        "version": "1.0",
+        "title": "Манифест Human-Native Corpus",
+        "description": "<p>The corpus manifesto presents the purpose, principles and architecture of an open research and methodological programme for environments that support human thinking, competence and agency.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "human-centered design"
+          },
+          {
+            "subject": "research programme"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          },
+          {
+            "subject": "cognitive science"
+          },
+          {
+            "subject": "субъектность"
+          },
+          {
+            "subject": "человеко-нативная среда"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Human-Native Corpus Manifesto",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/corpus-manifesto-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/corpus-manifesto-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998019",
+      "series_doi": "10.5281/zenodo.19077256",
+      "metadata": {
+        "title": "Динамика порога адаптации и системные эффекты распределённой когниции",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Adaptation Threshold Dynamics and Systemic Effects of Distributed Cognition",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "version": "3.0",
+        "description": "<p>ATD examines the adaptation of distributed systems of cognition to complexity, including coordination costs, human agency, recovery and conditional synthetic trajectories.</p>",
+        "resource_type": {
+          "id": "publication-preprint"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "complex systems"
+          },
+          {
+            "subject": "organizational adaptation"
+          },
+          {
+            "subject": "coordination costs"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "scenario analysis"
+          },
+          {
+            "subject": "ATD"
+          },
+          {
+            "subject": "Adaptation Threshold Dynamics"
+          },
+          {
+            "subject": "адаптация"
+          },
+          {
+            "subject": "распределённая когниция"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/foundation-adt-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/foundation-adt-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/foundation-adt-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/foundation-adt-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998072",
+      "series_doi": "10.5281/zenodo.19033527",
+      "metadata": {
+        "title": "Think Horizons Model (THM): интегративная теоретико-операциональная модель мышления",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Think Horizons Model (THM): An Integrative Theoretical and Operational Model of Thinking",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "version": "2.0",
+        "description": "<p>THM describes the construction, maintenance, verification and revision of working models under limits of attention, working memory and executive control.</p>",
+        "resource_type": {
+          "id": "publication-preprint"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "mental models"
+          },
+          {
+            "subject": "working memory"
+          },
+          {
+            "subject": "executive functions"
+          },
+          {
+            "subject": "cognitive load"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "THM"
+          },
+          {
+            "subject": "Think Horizons Model"
+          },
+          {
+            "subject": "мышление"
+          },
+          {
+            "subject": "субъектность"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/foundation-thm-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/foundation-thm-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/foundation-thm-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/foundation-thm-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990909",
+      "series_doi": "10.5281/zenodo.24990908",
+      "metadata": {
+        "version": "1.0",
+        "title": "Сквозная когнитивная механика",
+        "description": "<p>CCM integrates THM and ATD to explain how working models, external supports and the distribution of cognitive functions connect individual, organizational and institutional processes.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "cognitive science"
+          },
+          {
+            "subject": "systems theory"
+          },
+          {
+            "subject": "mental models"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "Cross-Scale Cognitive Mechanics"
+          },
+          {
+            "subject": "CCM"
+          },
+          {
+            "subject": "когнитивная механика"
+          },
+          {
+            "subject": "системы когниции"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Cross-Scale Cognitive Mechanics",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/foundation-ccm-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/foundation-ccm-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990911",
+      "series_doi": "10.5281/zenodo.24990910",
+      "metadata": {
+        "version": "1.0",
+        "title": "Когнитивная механика",
+        "description": "<p>The disciplinary manifesto defines a research programme for the organization of human cognition across individuals, groups and institutions, and the transmission of grounds for decisions.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "cognitive science"
+          },
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "research programme"
+          },
+          {
+            "subject": "decision making"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "Cognitive Mechanics"
+          },
+          {
+            "subject": "когнитивная механика"
+          },
+          {
+            "subject": "манифест дисциплины"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Cognitive Mechanics",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/foundation-cognitive-mechanics-manifesto-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/foundation-cognitive-mechanics-manifesto-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998073",
+      "series_doi": "10.5281/zenodo.19077811",
+      "metadata": {
+        "title": "Human-Native First (HNF)",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>HNF sets strategic principles and requirements for environments that support understanding, working models, independent continuation, verification and the development of human competence.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "human-native first"
+          },
+          {
+            "subject": "strategic response"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "human-compatible solutions"
+          },
+          {
+            "subject": "AI cognitive augmentation"
+          },
+          {
+            "subject": "cognitive substitution"
+          },
+          {
+            "subject": "adaptation"
+          },
+          {
+            "subject": "cognitive load"
+          },
+          {
+            "subject": "digital environments"
+          },
+          {
+            "subject": "HNF"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Human-Native First (HNF)",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/strategy-hnf-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/strategy-hnf-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/strategy-hnf-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/strategy-hnf-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998078",
+      "series_doi": "10.5281/zenodo.19088355",
+      "metadata": {
+        "title": "Human-Native Adoption (HNA)",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>HNA describes how to prepare and verify changes in educational, professional and organizational practice through problem formulation, evidence, bounded trials and evaluation of consequences.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "human-native adoption"
+          },
+          {
+            "subject": "adaptive contour"
+          },
+          {
+            "subject": "self-regulation"
+          },
+          {
+            "subject": "digital hygiene"
+          },
+          {
+            "subject": "switching cost"
+          },
+          {
+            "subject": "cognitive load"
+          },
+          {
+            "subject": "non-native environments"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "adaptation framework"
+          },
+          {
+            "subject": "HNA"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Human-Native Adoption (HNA)",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/adoption-hna-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/adoption-hna-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/adoption-hna-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/adoption-hna-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998083",
+      "series_doi": "10.5281/zenodo.19088857",
+      "metadata": {
+        "title": "Человеко-нативный дизайн (Human-Native Design, HND)",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>HND provides a design methodology for diagnosing problems, establishing requirements, comparing alternatives and evaluating digital, physical and organizational environments over the full cognitive task cycle.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "human-native design"
+          },
+          {
+            "subject": "environment redesign"
+          },
+          {
+            "subject": "cognitive ergonomics"
+          },
+          {
+            "subject": "full cognitive cycle"
+          },
+          {
+            "subject": "interpretation cost"
+          },
+          {
+            "subject": "handoff friction"
+          },
+          {
+            "subject": "context loss"
+          },
+          {
+            "subject": "design framework"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "HND"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Human-Native Design (HND)",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/design-hnd-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/design-hnd-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/design-hnd-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/design-hnd-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998088",
+      "series_doi": "10.5281/zenodo.19088884",
+      "metadata": {
+        "title": "HNF Program",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>HNF Program coordinates interdependent Human-Native initiatives across research, adoption, design and verification, tracing cognitive costs, agency and longitudinal consequences.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "HNF Program"
+          },
+          {
+            "subject": "implementation architecture"
+          },
+          {
+            "subject": "phased realization"
+          },
+          {
+            "subject": "workstreams"
+          },
+          {
+            "subject": "pilot logic"
+          },
+          {
+            "subject": "scaling pathway"
+          },
+          {
+            "subject": "strategic implementation"
+          },
+          {
+            "subject": "human-native first"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "HNF Program",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/strategy-hnf-program-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/strategy-hnf-program-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/strategy-hnf-program-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/strategy-hnf-program-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998091",
+      "series_doi": "10.5281/zenodo.19077660",
+      "metadata": {
+        "title": "ПРАГМАТИЧНЫЙ БЕРЕЖЛИВЫЙ ГУМАНИЗМ",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>PLH presents a protocol for coherent growth in mission-oriented organizations and programmes, with criteria for strategy, consequences and justified allocation of resources.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "pragmatic lean humanism"
+          },
+          {
+            "subject": "coherent growth"
+          },
+          {
+            "subject": "strategic filter"
+          },
+          {
+            "subject": "mission-oriented systems"
+          },
+          {
+            "subject": "human-compatible development"
+          },
+          {
+            "subject": "PLH"
+          },
+          {
+            "subject": "prioritization"
+          },
+          {
+            "subject": "long-horizon governance"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Pragmatic Lean Humanism",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/foundation-plh-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/foundation-plh-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/foundation-plh-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/foundation-plh-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998092",
+      "series_doi": "10.5281/zenodo.19077561",
+      "metadata": {
+        "title": "Разработка · Исследование · Внедрение (Development · Research · Deployment, D-R-D)",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "issourceof"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>D-R-D connects development, research, verification and deployment through bounded tests and explicit decisions about whether evidence supports implementation and scaling.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "development research deployment"
+          },
+          {
+            "subject": "research-practice principle"
+          },
+          {
+            "subject": "methodological frame"
+          },
+          {
+            "subject": "deployment discipline"
+          },
+          {
+            "subject": "implementation logic"
+          },
+          {
+            "subject": "translational practice"
+          },
+          {
+            "subject": "pilot logic"
+          },
+          {
+            "subject": "DRD"
+          },
+          {
+            "subject": "D-R-D"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Development · Research · Deployment (D-R-D)",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/methodology-drd-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/methodology-drd-full.md",
+          "language": "en",
+          "role": "full_text"
+        },
+        {
+          "path": "ru/methodology-drd-reader.md",
+          "language": "ru",
+          "role": "reader"
+        },
+        {
+          "path": "en/methodology-drd-reader.md",
+          "language": "en",
+          "role": "reader"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990913",
+      "series_doi": "10.5281/zenodo.24990912",
+      "metadata": {
+        "version": "1.0",
+        "title": "Доменная проекция HND: цифровые приложения и интерфейсы",
+        "description": "<p>HND Digital applies Human-Native Design to digital applications and interfaces, considering the cognitive task cycle, working models, external assistance, agency and independent continuation.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "human-computer interaction"
+          },
+          {
+            "subject": "interaction design"
+          },
+          {
+            "subject": "cognitive ergonomics"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "digital interfaces"
+          },
+          {
+            "subject": "Human-Native Design"
+          },
+          {
+            "subject": "HND Digital"
+          },
+          {
+            "subject": "цифровые интерфейсы"
+          },
+          {
+            "subject": "когнитивный опыт"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "HND Domain Projection: Digital Applications and Interfaces",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/design-hnd-digital-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/design-hnd-digital-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998093",
+      "series_doi": "10.5281/zenodo.19088921",
+      "metadata": {
+        "title": "Когнитивный опыт (Cognitive Experience, CgX)",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>CgX provides a cross-domain framework for evaluating how products, services, learning and working environments affect understanding, cognitive cost and human agency across tasks and over time.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "cognitive experience"
+          },
+          {
+            "subject": "cognitive design"
+          },
+          {
+            "subject": "experience architecture"
+          },
+          {
+            "subject": "domain-adaptive design"
+          },
+          {
+            "subject": "cognitive conditions of use"
+          },
+          {
+            "subject": "applied cognition"
+          },
+          {
+            "subject": "design layer"
+          },
+          {
+            "subject": "human-native design"
+          },
+          {
+            "subject": "CgX"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Cognitive Experience (CgX)",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/methodology-cgx-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/methodology-cgx-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990916",
+      "series_doi": "10.5281/zenodo.24990915",
+      "metadata": {
+        "version": "1.0",
+        "title": "Идеальный шторм или единый механизм?",
+        "description": "<p>An introductory analytical report on the adaptation threshold problem, observed pressures, estimated losses, and adaptation scenarios, with a route to the full ATD model.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "complex systems"
+          },
+          {
+            "subject": "organizational adaptation"
+          },
+          {
+            "subject": "coordination costs"
+          },
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "Adaptation Threshold Dynamics"
+          },
+          {
+            "subject": "порог адаптации"
+          },
+          {
+            "subject": "когнитивная стоимость"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "A Perfect Storm or a Common Mechanism?",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/corpus-adt-problem-full.md",
+          "language": "ru",
+          "role": "problem_entry"
+        },
+        {
+          "path": "en/corpus-adt-problem-full.md",
+          "language": "en",
+          "role": "problem_entry"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990918",
+      "series_doi": "10.5281/zenodo.24990917",
+      "metadata": {
+        "version": "1.0",
+        "title": "Карта тезисов и оснований Human-Native Corpus",
+        "description": "<p>An annotated map of corpus claims, their epistemic status, supporting sources and the conclusions each source supports, with an accompanying bibliography.</p>",
+        "resource_type": {
+          "id": "publication-annotationcollection"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "research transparency"
+          },
+          {
+            "subject": "evidence synthesis"
+          },
+          {
+            "subject": "knowledge representation"
+          },
+          {
+            "subject": "scientific claims"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          },
+          {
+            "subject": "карта тезисов"
+          },
+          {
+            "subject": "основания утверждений"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Human-Native Corpus Map of Claims and Evidence",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/corpus-claims-full.md",
+          "language": "ru",
+          "role": "claim_map"
+        },
+        {
+          "path": "en/corpus-claims-full.md",
+          "language": "en",
+          "role": "claim_map"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990920",
+      "series_doi": "10.5281/zenodo.24990919",
+      "metadata": {
+        "version": "1.0",
+        "title": "Источники карты тезисов и оснований",
+        "description": "<p>The annotated bibliography of the Human-Native Corpus claims and evidence map.</p>",
+        "resource_type": {
+          "id": "publication-annotationcollection"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "research transparency"
+          },
+          {
+            "subject": "evidence synthesis"
+          },
+          {
+            "subject": "knowledge representation"
+          },
+          {
+            "subject": "scientific claims"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          },
+          {
+            "subject": "карта тезисов"
+          },
+          {
+            "subject": "основания утверждений"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Sources for the Map of Claims and Evidence",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.24990918",
+            "relation_type": {
+              "id": "issupplementto"
+            },
+            "resource_type": {
+              "id": "publication-annotationcollection"
+            }
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/corpus-claims-bibliography.md",
+          "language": "ru",
+          "role": "bibliography"
+        },
+        {
+          "path": "en/corpus-claims-bibliography.md",
+          "language": "en",
+          "role": "bibliography"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990922",
+      "series_doi": "10.5281/zenodo.24990921",
+      "metadata": {
+        "version": "1.0",
+        "title": "Когнитивная механика. Источники",
+        "description": "<p>Source excerpts associated with the Cognitive Mechanics disciplinary manifesto.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "cognitive science"
+          },
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "research programme"
+          },
+          {
+            "subject": "decision making"
+          },
+          {
+            "subject": "human agency"
+          },
+          {
+            "subject": "Cognitive Mechanics"
+          },
+          {
+            "subject": "когнитивная механика"
+          },
+          {
+            "subject": "манифест дисциплины"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Cognitive Mechanics. Sources",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "scheme": "doi",
+            "identifier": "10.5281/zenodo.24990911",
+            "relation_type": {
+              "id": "issupplementto"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            }
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/foundation-cognitive-mechanics-manifesto-sources.md",
+          "language": "ru",
+          "role": "source_excerpts"
+        },
+        {
+          "path": "en/foundation-cognitive-mechanics-manifesto-sources.md",
+          "language": "en",
+          "role": "source_excerpts"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998102",
+      "series_doi": "10.5281/zenodo.19089054",
+      "metadata": {
+        "title": "Фреймворк создания доменных моделей (DMF)",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Domain Modeling Framework (DMF)",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998111",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-technicalnote"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>A framework and templates for building, testing, and maintaining a reconstructible domain model.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "domain modeling"
+          },
+          {
+            "subject": "systematization debt"
+          },
+          {
+            "subject": "knowledge structuring"
+          },
+          {
+            "subject": "domain model"
+          },
+          {
+            "subject": "transferable knowledge"
+          },
+          {
+            "subject": "modeling framework"
+          },
+          {
+            "subject": "ontology, domain architecture"
+          },
+          {
+            "subject": "DMF"
+          },
+          {
+            "subject": "SysDebt"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/methodology-dmf-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/methodology-dmf-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24998111",
+      "series_doi": "10.5281/zenodo.19088997",
+      "metadata": {
+        "title": "Фреймворк когнитивной эргономики (CEF)",
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Cognitive Ergonomics Framework (CEF)",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "version": "2.0",
+        "related_identifiers": [
+          {
+            "identifier": "10.5281/zenodo.24998083",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998073",
+            "relation_type": {
+              "id": "isderivedfrom"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998091",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998092",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-preprint"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998078",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998088",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-report"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "resource_type": {
+              "id": "publication-workingpaper"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ],
+        "description": "<p>An open engineering specification for measuring and reducing cognitive costs across a task, with pilot procedures and acceptance criteria.</p>",
+        "resource_type": {
+          "id": "publication-technicalnote"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "cognitive ergonomics"
+          },
+          {
+            "subject": "engineering specification"
+          },
+          {
+            "subject": "design requirements"
+          },
+          {
+            "subject": "pilot baseline"
+          },
+          {
+            "subject": "intervention logic"
+          },
+          {
+            "subject": "cognitive cost"
+          },
+          {
+            "subject": "CEF"
+          },
+          {
+            "subject": "evaluation framework"
+          },
+          {
+            "subject": "work systems"
+          },
+          {
+            "subject": "product design"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo"
+      },
+      "members": [
+        {
+          "path": "ru/methodology-cef-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/methodology-cef-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990924",
+      "series_doi": "10.5281/zenodo.24990923",
+      "metadata": {
+        "version": "1.0",
+        "title": "Информационная архитектура",
+        "description": "<p>A methodology for structuring access to information, preserving context through transitions, and verifying whether people can complete their tasks.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "information architecture"
+          },
+          {
+            "subject": "knowledge representation"
+          },
+          {
+            "subject": "cognitive experience"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Information Architecture",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/methodology-cgxia-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/methodology-cgxia-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990926",
+      "series_doi": "10.5281/zenodo.24990925",
+      "metadata": {
+        "version": "1.0",
+        "title": "CgX Schema",
+        "description": "<p>A specification of the cognitive roles, relationships, and machine-readable representation of elements in an information context.</p>",
+        "resource_type": {
+          "id": "publication-report"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "information modeling"
+          },
+          {
+            "subject": "cognitive experience"
+          },
+          {
+            "subject": "schema specification"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "CgX Schema",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/methodology-cgxs-full.md",
+          "language": "ru",
+          "role": "full_text"
+        },
+        {
+          "path": "en/methodology-cgxs-full.md",
+          "language": "en",
+          "role": "full_text"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990928",
+      "series_doi": "10.5281/zenodo.24990927",
+      "metadata": {
+        "version": "1.0",
+        "title": "Когнитивные пределы, адаптационное давление и человеко-нативный ответ: интегративная системная рамка",
+        "description": "<p>A working paper synthesizing evidence on cognitive limits, adaptation pressure, and how local performance relates to independent capability at different levels.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "distributed cognition"
+          },
+          {
+            "subject": "adaptation"
+          },
+          {
+            "subject": "evidence synthesis"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Cognitive Limits, Adaptive Pressure, and the Human-Native Response: An Integrative Systems Framework",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/foundation-a01-full.md",
+          "language": "ru",
+          "role": "working_paper"
+        },
+        {
+          "path": "en/foundation-a01-full.md",
+          "language": "en",
+          "role": "working_paper"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24990930",
+      "series_doi": "10.5281/zenodo.24990929",
+      "metadata": {
+        "version": "1.0",
+        "title": "Цифровая и ИИС-опосредованная среда в развитии ребёнка: возрастные режимы допуска, формирующая опора и риск когнитивного замещения",
+        "description": "<p>A working paper on age-graded digital access, formative scaffolding, and cognitive substitution with a program for systematic search and quantitative synthesis.</p>",
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "creators": [
+          {
+            "affiliations": [
+              {
+                "name": "Independent researcher; YuLab, Lipetsk, Russia"
+              }
+            ],
+            "person_or_org": {
+              "family_name": "Yudin",
+              "given_name": "Andrey A.",
+              "identifiers": [
+                {
+                  "identifier": "0009-0004-0432-5336",
+                  "scheme": "orcid"
+                }
+              ],
+              "name": "Yudin, Andrey A.",
+              "type": "personal"
+            }
+          }
+        ],
+        "rights": [
+          {
+            "id": "cc-by-4.0"
+          }
+        ],
+        "languages": [
+          {
+            "id": "eng"
+          },
+          {
+            "id": "rus"
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "child development"
+          },
+          {
+            "subject": "AI literacy"
+          },
+          {
+            "subject": "scaffolding"
+          },
+          {
+            "subject": "education"
+          },
+          {
+            "subject": "Human-Native Corpus"
+          }
+        ],
+        "additional_titles": [
+          {
+            "title": "Digital and AI-Mediated Environments in Child Development: Age-Graded Access, Formative Scaffolding, and the Risk of Cognitive Substitution",
+            "lang": {
+              "id": "eng"
+            },
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
+            "scheme": "url",
+            "relation_type": {
+              "id": "ispartof"
+            }
+          }
+        ]
+      },
+      "members": [
+        {
+          "path": "ru/foundation-a08-full.md",
+          "language": "ru",
+          "role": "working_paper"
+        },
+        {
+          "path": "en/foundation-a08-full.md",
+          "language": "en",
+          "role": "working_paper"
+        }
+      ]
+    }
+  ]
+}

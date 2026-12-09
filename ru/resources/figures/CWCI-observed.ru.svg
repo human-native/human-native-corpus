@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="566" viewBox="0 0 1120 566" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Годовой CWCI</title>
+<desc id="chart-desc"></desc>
+<rect width="100%" height="100%" fill="#f7f7f7"/>
+<text x="560.00" y="40.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500">Годовой CWCI</text>
+<text x="560.00" y="67.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400">2019–2025 · 19.11.2026</text>
+<defs><clipPath id="plot-clip-104"><rect x="90.00" y="164.00" width="980.00" height="275.00"/></clipPath></defs>
+<rect x="90.00" y="164.00" width="980.00" height="275.00" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+<line x1="90.00" y1="354.38" x2="1070.00" y2="354.38" stroke="#e8e8e8" stroke-width="1"/>
+<text x="78.00" y="359.38" text-anchor="end" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">110</text>
+<line x1="90.00" y1="248.62" x2="1070.00" y2="248.62" stroke="#e8e8e8" stroke-width="1"/>
+<text x="78.00" y="253.62" text-anchor="end" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">115</text>
+<line x1="90.00" y1="164.00" x2="90.00" y2="439.00" stroke="#e8e8e8" stroke-width="1"/>
+<text x="90.00" y="465.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">2019</text>
+<line x1="253.33" y1="164.00" x2="253.33" y2="439.00" stroke="#e8e8e8" stroke-width="1"/>
+<text x="253.33" y="465.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">2020</text>
+<line x1="416.67" y1="164.00" x2="416.67" y2="439.00" stroke="#e8e8e8" stroke-width="1"/>
+<text x="416.67" y="465.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">2021</text>
+<line x1="580.00" y1="164.00" x2="580.00" y2="439.00" stroke="#e8e8e8" stroke-width="1"/>
+<text x="580.00" y="465.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">2022</text>
+<line x1="743.33" y1="164.00" x2="743.33" y2="439.00" stroke="#e8e8e8" stroke-width="1"/>
+<text x="743.33" y="465.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">2023</text>
+<line x1="906.67" y1="164.00" x2="906.67" y2="439.00" stroke="#e8e8e8" stroke-width="1"/>
+<text x="906.67" y="465.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">2024</text>
+<line x1="1070.00" y1="164.00" x2="1070.00" y2="439.00" stroke="#e8e8e8" stroke-width="1"/>
+<text x="1070.00" y="465.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400">2025</text>
+<text x="580.00" y="506.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500">Год</text>
+<g transform="translate(22.00 301.50) rotate(-90)"><text x="0.00" y="0.00" text-anchor="middle" fill="#555555" stroke="none" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500">CWCI</text></g>
+<path fill="none" stroke="#236782" stroke-width="2.80" stroke-linejoin="round" stroke-linecap="round" d="M 90.00 343.81 L 253.33 390.35 L 416.67 263.42 L 580.00 208.42 L 743.33 299.38 L 906.67 269.87 L 1070.00 339.63" clip-path="url(#plot-clip-104)"/>
+<circle cx="90.00" cy="343.81" r="3.1" fill="#ffffff" stroke="#236782" stroke-width="1.8"/>
+<circle cx="253.33" cy="390.35" r="3.1" fill="#ffffff" stroke="#236782" stroke-width="1.8"/>
+<circle cx="416.67" cy="263.42" r="3.1" fill="#ffffff" stroke="#236782" stroke-width="1.8"/>
+<circle cx="580.00" cy="208.42" r="3.1" fill="#ffffff" stroke="#236782" stroke-width="1.8"/>
+<circle cx="743.33" cy="299.38" r="3.1" fill="#ffffff" stroke="#236782" stroke-width="1.8"/>
+<circle cx="906.67" cy="269.87" r="3.1" fill="#ffffff" stroke="#236782" stroke-width="1.8"/>
+<circle cx="1070.00" cy="339.63" r="3.1" fill="#ffffff" stroke="#236782" stroke-width="1.8"/>
+</svg>

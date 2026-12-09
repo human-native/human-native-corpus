@@ -1,0 +1,2 @@
+configuration_id,institution_rate,cultural_rate,mentor_transmission_rate,mentor_fidelity,substitution_rate,practice_midpoint_relative_year,practice_diffusion_rate,practice_upper_bound,reference_atrophy_rate,substitution_recovery_rate,work_entry_age,mentor_min_age,work_exit_age,full_reference_years,wpp_anchor_year,horizon_years,data_status
+CENTRAL,0.05,0.03,0.06,0.7,0.04,20,0.15,0.9,0.018,0.008,20,35,64,15,2025,60,model_reconstructed

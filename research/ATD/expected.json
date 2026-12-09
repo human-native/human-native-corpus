@@ -1,0 +1,18 @@
+{
+  "output/practice/annual_comparison.csv": {
+    "rows": 304,
+    "lf_sha256": "0eceb8533a7ccdfdc5b8eef23faa4f3c86f7d85241340153edf65fbf3afdebab"
+  },
+  "output/practice/sensitivity.csv": {
+    "rows": 48,
+    "lf_sha256": "514ab0062e7e0b2b4df607af96b4b3d98dd33e3d72a268d64ebbf1fcf73a7b9a"
+  },
+  "output/cohort/course_change_by_year.csv": {
+    "rows": 41,
+    "lf_sha256": "2a58e85c461928231515dc9beef1ec74299dbc589f17c9b7f21fca0d14fffe10"
+  },
+  "output/cohort/course_change_sensitivity.csv": {
+    "rows": 300,
+    "lf_sha256": "ad4c26498f11bb04f38f9773a0b98a661d9a55421aa5769decda347e055e109f"
+  }
+}
