@@ -1,41 +1,43 @@
----
-version: "2.0"
----
-
 # Human-Native Design. Reader
 
-This reader introduces Human-Native Design (HND). The framework helps design an environment in which people can understand the state of a task, act, and recover the course of their work when conditions change.
+This reader presents Human-Native Design (HND), a framework for determining what work an environment must support, turning that understanding into design requirements, and checking the outcome under conditions of use.
 
 ## Why usability can be insufficient
 
-An interface with a clear button and a fast response may pass a usability test. A harder question arises after an interruption or a handoff. Suppose a dispatcher opens a repair request, finds the date of the previous service, and asks a contractor for confirmation. An hour later a colleague opens the same request. If the screen only shows “in progress,” the colleague has to find out again what is known, what question is open, and who owns the next action.
+A maintenance service moves shift handovers into a digital log. An engineer can quickly mark an inspection as complete. The receiving shift sees the status, and still has to work out what information the engineer used, which part of the equipment it concerns, and what remains to be checked. The form saves time when one person closes an entry and can increase the cost for the next person resuming the task.
 
-Established design methods help make an action intelligible, reduce unnecessary effort, and compare the result with the task. HND observes a complete work episode and how it continues. In the repair example, the new interface is useful if the findings of one participant can be used by another, resumption is affordable, and someone can notice a confirmation that refers to the wrong version of the request.
+Usability helps people find features and carry out familiar actions. Ergonomics and process research reveal what work requires in actual conditions. HND connects these observations to the design of the activity as a whole. Start by identifying what participants need to understand, do, check, or pass on. Use that work to choose how the environment is organized, assign functions, and define criteria for verification.
+
+Several causes can produce the same problem in the log. Information may be missing, unavailable to the receiving shift, or presented without a link to the equipment and the decision. There may also be an issue of authority, when an engineer can see the grounds and another specialist must approve an action. Each cause calls for a different change. The team examines actual handovers before selecting the function and the scope of the design.
+
+A project can start from a complaint, a new technology, or the findings of a previous test. The entry stage establishes the design problem and intended outcome. Diagnosis examines the mechanism. Architecture connects functions and components. The project cycle takes a chosen option through a prototype to a decision. Evaluation, integration, and handover accompany the work. New findings can take the team back to the scope or requirements.
 
 ## From cognitive work to the design of the environment
 
-Diagnosis begins with the result the participant needs to achieve and the relations they need to keep track of along the way. Where are they in the task? How do they distinguish evidence from supposition? What tells them the action is permissible? What changes if an operation is interrupted, information is incomplete, or someone else has the right to decide?
+The system boundary includes everything on which the outcome materially depends. For the log, this includes the working record, documents, roles across both shifts, and the approval process. The designer specifies a function and its requirements. For example, the receiving shift must be able to identify which inspection has been completed, on what grounds, and who should take the next action. The team compares ways of meeting this requirement against a common criterion.
 
-Next, choose the level of change. Sometimes presenting information differently is sufficient. Sometimes the problem lies in a missing action, poorly coordinated roles, or loss of state between systems. In those cases, a new screen only moves the difficulty elsewhere. A requirement sets a testable condition. The team then compares possible solutions and tests the chosen one against that condition.
+**Representation, orientation, and understanding.** The record groups the current status, the grounds for decisions, and open issues so a person can build a working model of the case. The decision stays linked to the object, conditions, and evidence. A quick overview helps people find the right record, while direct access to detail supports review and the handling of exceptions.
 
-The environment performs connected functions:
+**Action, feedback, and verification.** The engineer can see what action their role permits and what changes when it is confirmed. If a relevant property changes, the system helps reveal the discrepancy before a decision is made. The way to correct an error depends on its cost and on whether the action can be reversed safely.
 
-- **Representation and orientation.** Objects, state, decision history, and significant distinctions are visible where people use them.
-- **Action and verification.** Feedback shows what happened, how it follows from the action, and what can be corrected.
-- **Continuity.** A pause preserves the goal, known information, the open question, the trace of verification, and the next action.
-- **Learning and transfer.** Supports make a first attempt possible and show which part of the work someone has learned.
-- **Joint activity.** Roles, permissions, and responsibilities are visible at transitions. Anyone who finds an exception can report it and route it to the appropriate owner.
+**Continuity, recovery, and transfer.** After a pause, a person reconstructs the state of the work from the information that has been retained. In a new situation, they recognize which parts still apply and which need to be checked again. This capability calls for a separate test from the ease of completing the form on first use.
 
-For a repair system, this might mean a status card that shows the exact question sent to the contractor, the source of the date, and the applicable version of the terms. The next person can see what action is justified. On a new type of repair, they can return to the relevant condition, work out its limits, and challenge an automatic recommendation.
+**Collaborative work, roles, and accountability.** Each participant needs the information and authority necessary for their part of the work. A handover retains the grounds for the decision, open issues, the responsible role, and the next check. If AI produces a preliminary summary, the design preserves data provenance, the means to verify the result, and the person's authority to change the course of the work.
+
+These design choices need to fit together. A shorter record saves effort for the first shift, and losing a relevant detail can delay the next shift. The severity of consequences, the range of conditions, and the needs of different groups affect where the design can be simplified and where a reliable check is needed. Cross-cutting checks cover safety, privacy, the limits of personalization, and reversibility. For example, the receiving shift needs access to the grounds for a decision, and personal information is available only to roles that need it for their work.
 
 ## Testing a design
 
-The engineering cycle connects observation, requirements, prototyping, and testing in use. Before building, record the initial procedure, participants, costs of error, and criteria for a good outcome. Compare time, accuracy, and distribution of work. Test recovery after interruption, a handoff, and reaction to a changed condition separately. Transfer to another group or field calls for its own test.
+Derive requirements from the problem, compare concepts, create a testable representation of the design, and try it in useful work. Use the original procedure as the baseline. A test of the log includes typical handovers, incomplete entries, recovery after an interruption, and a change to an important condition. When the cost of error is high, limit the test and provide a safe way to stop.
 
-With AI, the delegated role matters. Search, interpretation, recommendation, and execution call for different levels of scrutiny. In each case, participants need the grounds and status of an answer, a way to flag doubt, and a clear boundary for action. For demanding tasks, compare the first gain with subsequent rework, independent checking, and changes in the support people need.
+Different requirements need different observations. Time spent entering a record describes the cost of one operation. Asking someone to reconstruct the grounds for a decision and choose the next action tests understanding. The number of cases that require renewed review after a handover shows part of the cost across the entire process. To assess dependence on an automated summary, observe how people continue when it is unavailable and whether they detect an error in an ordinary record.
+
+The findings support a choice. Accept a prototype under specified conditions, revisit the requirements, revise the design, restrict its use, or stop. If two designs speed up data entry equally and one enables the receiving shift to explain decisions and continue when conditions change, the test identifies an additional design benefit.
 
 ## Passing on the result
 
-When the cause remains uncertain, turn it into a research question. When requirements are sufficient, pass them to implementation with acceptance criteria and rollback conditions. When change affects several owners, a program coordinates dependencies and checks consequences at the new scale. The receiving team should be able to recover the grounds for the decision and take the next step.
+Pass development a goal, testable requirements, a system boundary, design alternatives, and acceptance criteria. State uncertainty about the mechanism as a research question. When a change to the log also depends on staff training and procedures across several departments, pass those dependencies and the conditions for joint evaluation to the program. Acceptance includes whether the next party can reconstruct the logic of the design and perform its part of the work.
 
-Sections 3–5 of the full HND cover diagnosis and choosing what to design. Sections 6–10 describe the functions of the environment. Sections 11–17 connect engineering, handoffs, AI, and assessment. The appendices provide forms for diagnosis, specification, acceptance, and revision. [Full Human-Native Design text](design-hnd-full.md)
+The same design process can be used to allocate rooms in an education center. After a booking is canceled, a coordinator checks available times, constraints of scheduled sessions, and the basis of the earlier decision, then agrees on a replacement. The design is evaluated on how it supports that action when conditions change.
+
+In the [full HND document](design-hnd-full.md), §§3–5 explain problem definition and requirements. §§6–10 describe the four architectures for activity and how they fit together. §§11–17 cover testing, acceptance, and handover. The appendices show how to trace an observation through a requirement and a design choice to a finding. This matters when an operation becomes easier and the quality of the overall work changes in a different way.

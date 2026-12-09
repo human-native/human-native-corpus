@@ -172,6 +172,8 @@ HNF sets out six interrelated principles. Each specifies a management requiremen
 
 The principles are assessed together across the full cycle of activity. A local improvement must be reconsidered if it shifts the load to other participants or later stages, makes verification harder, conceals the actual complexity, entrenches dependence, or distributes benefits and costs unevenly.
 
+A support service uses AI to handle warranty claims. Staff receive a first answer sooner. The result across the whole case depends on who notices an exception, can verify the grounds for the decision, and takes on any repeated work. If savings at the first step coincide with repeated reviews, the team examines how support is provided and who has access to the information needed for a revision. Section 9 describes how to test this.
+
 ### 4.2. Performance with Understanding, Human Agency, and Responsibility
 
 A consequential outcome meets the HNF standard when the responsible person or group understands the goal, the grounds, the quality criteria, the material limitations, and the possible consequences of the decision. They have the authority to compare options, request verification, change direction, stop the action, and choose another way forward.
@@ -729,6 +731,8 @@ A human-compatible IIS delivers measurable benefit within its declared scope, re
 A pilot translates HNF principles into a change that can be tested in real activity. It may concern a work process, educational practice, product, service, interface, organizational rule, or information-intellectual system. It must show whether the intervention delivers the stated benefit, how it distributes cognitive cost and responsibility, and what consequences follow the initial effect.
 
 A pilot tests a solution through a bounded series of attempts. Demonstrating a preselected solution is insufficient. Its resources must provide from the outset for repeated trials, comparison of alternatives, error correction, observation after a change in support, and the possibility of stopping the initiative without pressure on participants. A single successful episode establishes technical feasibility. It does not establish that the result holds or that the solution is ready to scale.
+
+In the service described in §4.1, the team records the initial procedure and the number of repeated reviews for comparable claims before the pilot. During the pilot, it checks whether handling time decreases at equal quality and how much work is repeated at handover. It then changes a material warranty condition and observes whether staff can detect the change, check the grounds for the previous answer, and refer an exception to the person authorized to decide. This identifies the conditions in which the gain persists.
 
 <!-- visual-id: VIS-GLOBAL-B1A8E13A2B -->
 ```mermaid

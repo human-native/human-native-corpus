@@ -124,6 +124,8 @@ HNF can add value only if it converts the longitudinal concern into measurable d
 
 ## 4. Requirements for an Integrative Systems Framework
 
+The quality of an answer in a specific episode describes immediate performance. Evidence of transfer requires a task with changed conditions. To explain the outcome of collaborative work, establish who notices the change, who verifies the decision, and who bears the cost of correction.
+
 The review yields eight requirements for any framework claiming to connect cognition, adaptation, and design.
 
 1. **Explicit unit of analysis.** Every claim must identify whether it concerns an individual, team, organization, institution, or coupled human–technology system.

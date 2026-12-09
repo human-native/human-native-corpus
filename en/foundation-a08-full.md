@@ -195,6 +195,8 @@ Findings on adult productivity require separate testing in children. Product qua
 
 ## 5. Age-graded access
 
+Section 4 brings together studies across ages, tasks, and forms of support. Comparing these studies helps select conditions and forms of assistance to test in each age band. When evaluating formative support, examine separately which action a child can explain and repeat after the task changes or support is reduced.
+
 The proposed periodization is intended for program design and research. Individual readiness depends on language development, self-regulation, experience, individual characteristics, the task, and available support. Age boundaries help structure research and distinguish different use regimes. Readiness must be assessed separately.
 
 | Age | Regime | Starting position | Role of digital environments and IIS | Principal criterion |

@@ -1,39 +1,39 @@
----
-version: "2.0"
----
-
 # Pragmatic Lean Humanism. Reader
 
-This reader introduces Pragmatic Lean Humanism (PLH). It proposes a way to assess growth in an organization, practice, or infrastructure by looking at the complete outcome and the conditions in which people can continue to develop.
+This reader presents Pragmatic Lean Humanism (PLH), a way to assess whether growth builds the capacity to act and cooperate, what purpose it serves, and how its benefits and costs are distributed.
 
 ## What counts as growth
 
-Productivity, output, and reach provide clear signals. Long-term calculations account for investment and operating costs. An aggregate measure can improve while other people bear the costs or costs only emerge later.
+A course automates calculations and sees more assignments completed. The number of assignments and the time they take describe a real local gain. The question of learning becomes visible in the next task. Can a student select a method of calculation, explain the choice, and notice when the previous approach no longer applies? This helps determine whether the tool freed time for more substantive work or took over the operation the student was meant to learn.
 
-Suppose a repair service speeds up its work by prohibiting crews from changing the approved procedure. This reduces coordination when faults are routine. With a new kind of failure, the crew completes the old form, the manager checks the request again, and the customer waits for another visit. If expansion decisions are based on first response time, the metric hides repeat work and a diminished ability to investigate exceptions.
-
-PLH connects **pragmatism, leanness, and humanism**. Together they provide a criterion for coherent growth. A useful outcome can be reproduced, costs are visible, and people retain the capacity to reorganize their work when conditions change.
+Analysis of outcomes and costs can compare two ways of running the course. An organizational assessment shows whose work has changed and what resources will be needed later. PLH connects these questions to the direction of development. In the model, **coherent growth** occurs when useful outcomes, accumulated capability, and long-term purpose reinforce one another. A single success can be accidental. Coherent decisions make it possible for the next step to build on the previous one.
 
 ## Three foundations
 
-**Pragmatism** requires naming a consequential result and what would show that the action helped. The objective is defined by real consequences. If new rules speed up closing a ticket in the log, the check must show the condition of the equipment and what happens to repeat requests.
+**Pragmatism** calls for an outcome that matters and an observable way to recognize it. In a course, the outcome can be the ability to select a comparison method for a new set of observations and explain why it applies. The number of completed calculations also provides information when its contribution to the outcome is clear.
 
-**Leanness** includes material, operating, and cognitive costs. Costs of comprehension, coordination, verification, recovery, and keeping alternatives available all count. Their distribution matters. A cost can be tolerable for a limited period, such as during training. To continue the practice, it matters who bears the cost, what could change it, and how it can be observed.
+**Leanness** takes into account costs across the work. In a course these include student effort, teaching preparation and verification, tool support, repeated explanations, and recovery after errors. Automated calculation can remove mechanical work. Whether the savings persist depends on how much verification is subsequently required and whether another teacher can carry on using the same basis.
 
-**Humanism** establishes ethical conditions for cooperation. Transparency, the right to report an error, identifiable accountability, and protection from concealed transfers of harm have value in their own right. They also affect the stability of cooperation. When staff can report an exception and know who can revise the rule, the system detects the limits of an accepted decision sooner.
+**Humanism** keeps people and their ability to participate in decisions among the goals and constraints. For students this means access to the grounds for decisions, an opportunity to change a choice, and feedback that addresses their reasoning. For teachers it means being able to see where automation obscured an error and to revise the way support is provided. At an organizational scale, it involves the distribution of work, the risk of dependence, and the conditions for cooperation.
 
-The three foundations constrain one another. Usefulness requires a connection between effort and result. Accounting for full cost helps avoid decisions that deplete resources needed for further adaptation. Humanistic conditions specify which consequences are permissible for people, even when the aggregate balance looks favorable.
+The three foundations work together. A useful outcome gives purpose to savings. Total cost shows where the savings accrue. Attention to people shows the consequences for participants and their future work.
 
 ## Why a successful outcome still needs checking
 
-One success can depend on particular people, unusually close attention, or temporary support. Development is visible in repetition and recovery. The repair service can compare routine cases, a change of conditions, and repeat work after a procedure changes. If the result holds only as long as an expert remembers every exception, growth depends on that person's availability. A consequential change would be other participants learning to detect an unusual case and return what they find to the shared rule.
+Time, money, current revenue, and other resources available for the next action provide **tactical fuel**. For a course this includes available hours, teachers, and tools. The **strategic frame** preserves results across cycles. It includes the sequence of assignments, verification practices, usable materials, and trained staff. **Mission** gives a basis for choosing among useful options. If the purpose of the course is to build independent judgment, part of the time freed up can go to selecting methods and checking their conditions. The mission helps determine which productive use of time matters most.
 
-If a technician objects to a new procedure, the team records where the technician expects extra work, what alternative they propose, and what observation would prompt the team to reconsider it. For example, faster intake might lead to repeat visits. If repeat visits increase, the team has grounds to compare the options again, accounting for both the technician’s time and the customer’s.
+Tactical returns help sustain the frame. The frame allows individual successes to accumulate. Mission gives that accumulation direction. Their relationship helps identify common failure modes. Improvement in current indicators coupled with constant manual correction suggests reactive activity. A frame that directs resources to maintaining procedure and yields little useful work tends toward bureaucracy. A mission needs resources and a practical way of working. When well-supported operations no longer help identify a new direction, the system reaches a growth ceiling. Fuel and direction without a frame give rise to bursts and reversals, with each cycle returning to mobilization. A frame and direction without fuel leave a possible path with too few resources to follow it. The diagnosis changes the intervention. Additional funding can help a project short of immediate resources. Recurring setbacks call for a way to retain the results of work already paid for.
 
-PLH proposes several testable hypotheses. For example, transparency may reduce the cost of repeat checks, taking participants’ constraints into account may reduce the costs of overload and recovery, and a lower full cost of cooperation may help implementation hold up over time. To test these relationships, compare ways of working and observe their consequences long enough to capture delayed effects. Each finding retains its own scope.
+The model gives rise to testable expectations. Access to the grounds for a decision can reduce the cost of checking it again. A practice in which a participant must choose and defend a method can support transfer. Each expectation needs observations on comparable tasks, since experience, working conditions, and support also affect the outcome.
 
 ## Applying the protocol
 
-State the mission or human need that gives the development its purpose. Describe observable results, significant costs, and who bears those costs. Set conditions that protect people and preserve the system's ability to respond later. When conditions change, trace who detected a discrepancy, which alternatives were available, and who could redirect the work. Assess a local gain alongside its effects in repetition and at greater scale.
+Start with the intended outcome and mission. Specify what needs to change for participants, what work would make that change observable, and which costs are acceptable. Record who benefits, who takes on extra verification, and which resources and forms of support will be needed after the first cycle.
 
-Sections 1–2 of the full PLH explain the three foundations. Sections 3–4 present their basis, the hypotheses, and the axioms. Sections 5–10 connect modes of degradation, the criterion for development, and the protocol for applying it. [The example in §9](foundation-plh-full.md#9-scope-of-application) shows how a teacher checks whether students can independently choose a method for working with data. Section 10 examines the consequences of a decision for participants. Sections 11–12 set out the limits of the conclusions and provide the sources. [Full PLH text](foundation-plh-full.md)
+In the course, compare two arrangements with the same accuracy requirement. In the first, the tool suggests a comparison method and performs the calculation. In the second, the student explains which observations are related and why the chosen method answers the question, then delegates the calculation. Both arrangements are evaluated for accuracy and time. A new task reveals who notices a change in the structure of the data, independently revises the method, and can explain the choice.
+
+Assess separately how each arrangement affects the total cost of cooperation. A faster answer might lead to more individual reviews by the teacher. A brief explanation of the choice may take time at first and reduce errors later. The decision needs comparable observations, a way to provide feedback, and a rule for reviewing the measure.
+
+Consider a standard for handing over requests between teams. The mission determines what the organization needs to preserve for the customer. Tactical fuel covers the transition, and the frame makes the grounds for each exception available to the next team. Comparing time, returned cases, and the ability to act under changed conditions helps apply the same protocol to different work.
+
+In the [full PLH document](foundation-plh-full.md), §§1–4 explain the three foundations and parameters of growth. §§5–7 describe accumulation and modes of degradation. §§8–10 offer questions for practical assessment, a map of applicability, and a human-level application of the protocol. These sections help when one option yields a better immediate result and another preserves more capability and improves cooperation over time.

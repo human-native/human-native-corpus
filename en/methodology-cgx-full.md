@@ -232,7 +232,7 @@ These entities, states, and events help identify **what changed in a cognitive e
 
 # 6. How cognitive quality arises: four mechanisms
 
-The mechanisms provide a causal structure for the three central questions. CgX applies four mechanisms from the broader THM and ATD foundations to its own subject.
+People build a working model from available cues. Time and effort are distributed across the episode. External support changes which operations are performed and who owns the decision. Repeated episodes change the ability to handle a subsequent task. CgX uses these four mechanisms to examine understanding, total cognitive cost, and the preservation of agency (§7). The applied analysis draws on the mechanisms of thinking and adaptation described in THM and ATD.
 
 ## 6.1. Mechanism 1. Reconstructing a working model
 

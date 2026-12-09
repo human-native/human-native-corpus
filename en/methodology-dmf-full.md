@@ -75,6 +75,8 @@ Figure 2. DMF access levels L0 / L1 / L2 / L3. The diagram gives a minimal multi
 
 L0–L3 indicate the level of detail presented to the reader. The level of revision depends on what changes in the task. Adjusting a single parameter may require consulting a detailed justification at L3.
 
+After authority changes in the example in §4.1, the staff member receiving the case needs to determine who can now approve the next step. L0 gives a quick way into that question. L1 shows the roles and approval rule. L2 helps identify which operations are affected by the transfer of authority. L3 gives access to the grounds for the rule and the conditions under which it applies. For an ordinary handover, finding the right role can be sufficient. Revising the approval process may require both a map of dependencies and the detailed rationale.
+
 ### 3.1. Domain brief
 
 - Name of the domain.

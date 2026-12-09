@@ -146,6 +146,8 @@ The corpus provides a basis for working with these possibilities and risks while
 
 ## 5. Overview of the Architecture
 
+The warranty case in The ADT Problem poses different tasks for staff, organizations, and researchers. A staff member works out which information changes the decision. The organization provides access to that information, a way to hand over the case, and a way to review the decision. Researchers examine when assistance speeds up work across the service and when it shifts verification to the next stage. Models of thinking and adaptation help explain this effect. Applied work connects that explanation to changes in the environment and in practice.
+
 The Human-Native Corpus comprises an interconnected research, methodological, and operational core and three integral layers that extend throughout the corpus. These are the research layer, the evidence layer, and the tools layer.
 
 The document core sets out the models, strategic principles, applied frameworks, and common methodology for orchestration. The three layers support the generation and testing of knowledge, the tracing of its grounds, and the reuse of practices.

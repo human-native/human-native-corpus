@@ -40,6 +40,7 @@ The model is not a clinical diagnostic system, a complete psychometric scale, a 
 
 ## 2. Scope of the Model
 
+The same task makes different demands depending on which relations the cognitive agent can assemble, retain, and verify. These differences arise in individual problem solving, in the distribution of work among a person, other participants, and external supports, and in the development of the capacity for thinking itself. THM connects these cases through the structure of the working model of reality. The sections that follow specify which phenomena the model addresses and the scope of its explanation.
 
 ### 2.1. What THM Describes
 
@@ -3078,9 +3079,9 @@ External mediation is analyzed not through the proposition that “supports help
 
 ## 13. Architecture of External Cognitive Mediation
 
-*Notation — required task horizon (`H_req(T)`), working horizon (`H_work(S,T,t)`), actual strategy depth (`N_depth_actual(S,T,t)`), effective mobilizational salience (`M_eff(S,T)`), M-budget (`M_budget(S,T,t)`), stress calibration of mobilization (`M_stress(S,t)`), domain competence (`Cptn(S,D,t)`), cost profile (`Cost_profile(S,T,t | H_req(T))`), substantive verification (`Verify(T)`), solution-method transfer (`Transfer(T)`), effective working capacity (`R_eff(S,D,T,t)`), retention resource (`U(S,t)`), effective support gain (`Support_gain_eff(S,T,X)`), support use cost (`T_use(S,T,X)`), and net support effect (`Support_net(S,T,X)`).*
-
 External cognitive mediation in THM describes how external supports change the conditions under which a cognitive agent builds, retains, verifies, and transfers a working model. An external contour can radically alter the cost of work, context stability, access to domain criteria, verification quality, M-budget, and the possibility of transfer. Ownership of the working horizon is determined by what the cognitive agent can retain, verify, and transfer.
+
+*Notation — required task horizon (`H_req(T)`), working horizon (`H_work(S,T,t)`), actual strategy depth (`N_depth_actual(S,T,t)`), effective mobilizational salience (`M_eff(S,T)`), M-budget (`M_budget(S,T,t)`), stress calibration of mobilization (`M_stress(S,t)`), domain competence (`Cptn(S,D,t)`), cost profile (`Cost_profile(S,T,t | H_req(T))`), substantive verification (`Verify(T)`), solution-method transfer (`Transfer(T)`), effective working capacity (`R_eff(S,D,T,t)`), retention resource (`U(S,t)`), effective support gain (`Support_gain_eff(S,T,X)`), support use cost (`T_use(S,T,X)`), and net support effect (`Support_net(S,T,X)`).*
 
 At the neurocognitive level, external mediation changes how load is distributed between the human cognitive agent's internal contour and external media, procedures, participants, or the IIS contour. An external support can offload working memory, stabilize attention, reduce the cost of context recovery, strengthen error checking, support M-mobilization, and expand the available M-budget. At the same time, it can create switching, obscure the provenance of an inference, move verification outward, compress the M-budget, or create the appearance that the model is being retained. Part II treats external mediation as a change in the conditions of working sufficiency defined in Part I.
 
@@ -3122,7 +3123,6 @@ flowchart TD
 Not all variables are expanded in this overview. A full check includes `H_req`, `U`, `Cptn`, `M_eff`, `M_budget`, `M_stress`, `N_depth_actual`, `Env`, `R_eff`, `Cost_profile`, `Verify`, `Transfer`, `Support_gain_eff`, `T_use`, and `Support_net`.
 
 This diagram defines the first layer of the architecture. External support can enter working capacity through `X_mod(S,T,t)`, but the resulting `H_work(S,T,t)` is not inferred from the mere presence of support. It is determined by what the cognitive agent actually retains and can verify or transfer.
-
 
 ### 13.1. Why THM Needs an External Contour
 
@@ -3616,9 +3616,9 @@ For THM, this distinction is critical. It allows the strength of external contou
 
 ## 14. Non-Agentic and Regulatory External Supports
 
-*Notation — execution budget (`M_budget(S,T,t)`) and cost profile (`Cost_profile(S,T,t | H_req(T))`); required task horizon (`H_req(T)`).*
-
 Non-agentic and regulatory external supports are the first layer of external cognitive mediation. They do not have an intentional stance of their own, do not argue with the human cognitive agent as another person does, and do not generate a coherent surface as AI does. Their strength lies in changing the form of retention, addressing, return, structuring, verification, and the rhythm of work.
+
+*Notation — execution budget (`M_budget(S,T,t)`) and cost profile (`Cost_profile(S,T,t | H_req(T))`); required task horizon (`H_req(T)`).*
 
 This layer includes material, informational, procedural, and environmental forms of external mediation: notes, books, diagrams, tables, checklists, boards, interfaces, clocks, calendars, timers, notifications, task queues, and physical and digital workspaces.
 
@@ -3642,7 +3642,6 @@ Non-agentic supports are therefore assessed through four questions:
 ```
 
 If a support reduces the cost of retention but disrupts concentration through frequent interruptions, its net effect may be negative. If a diagram reduces reconstruction cost but imposes false causality, it increases external coherence while simultaneously weakening verification. If an interface accelerates access but erases source provenance, it helps access memory while weakening traceability.
-
 
 ### 14.1. General Principle: Support Without Agency of Its Own
 
@@ -4123,9 +4122,9 @@ flowchart TD
 
 ## 15. Procedural and Verification Supports
 
-*Notation — full cost of using a support (`T_use(S,T,X)`); external support (`X`).*
-
 A procedural and verification support is an external contour that specifies the order of action, conditions for progression, stopping criteria, the form of verification, and the way to return to a task after an error or pause. This class includes rules, protocols, checklists, standards, templates, constraints, workflows, and decision gates.
+
+*Notation — full cost of using a support (`T_use(S,T,X)`); external support (`X`).*
 
 A procedural and verification support specifies the route through a task: what to do first, what to verify, where to stop, what result counts as sufficient, when to repeat a step, and when to pass the work onward. Its function includes the order of action, transition conditions, verification criteria, and ways to recover after an error or interruption.
 
@@ -4162,7 +4161,6 @@ flowchart TD
     G -->|"model and verification"| I["Working sufficiency increases"]
     G -->|"form only"| J["Formal completion<br/>without stable understanding"]
 ```
-
 
 ### 15.1. General Principle: External Order of Action
 
@@ -4612,9 +4610,9 @@ flowchart TD
 
 ## 16. Human Social Co-processing
 
-*Notation — holding budget (`Hold_budget`), working horizon (`H_work(S,T,t)`), and reassembly tax (`T_adapt_pattern`).*
-
 Human social co-processing is an external cognitive contour in which another human cognitive agent, group, or community participates in assembling, verifying, retaining, refining, or transferring a working model. Unlike a note, diagram, timer, or procedure, a social support is not merely a carrier of information or an order of action. It brings into the task another human model carrier with their own experience, competence, attention, responsibility, trust, interpretation, and working model.
+
+*Notation — holding budget (`Hold_budget`), working horizon (`H_work(S,T,t)`), and reassembly tax (`T_adapt_pattern`).*
 
 In THM, social co-processing matters because a substantial share of cognitive work, historically and in practice, takes place between people: through learning, mentoring, expert judgment, disagreement, collaborative design, collective verification, professional norms, organizational memory, and communities of practice. A human cognitive agent rarely constructs a working model in complete isolation. The agent inherits language, distinctions, quality criteria, and methods of verification from other agents and groups.
 
@@ -4657,7 +4655,6 @@ flowchart TD
     G --> R["Risk of false clarity<br/>or a false sense of model ownership"]
     H --> R
 ```
-
 
 ### 16.1. General Principle: Another Person as a Carrier of the Model
 
@@ -5030,16 +5027,15 @@ A social result may be accepted for action even when part of the model remains w
 
 ## 17. Borrowed Horizon
 
-*Notation — actual nesting depth (`N_depth_actual(S,T,t)`), task version (`TaskVersion_i`), execution strategy (`Strategy_i`), execution budget (`M_budget(S,T,t)`), retention budget (`Hold_budget`), verification budget (`Verify_budget`), and cost profile (`Cost_profile(S,T,t | H_req(T))`).*
-
 A **borrowed horizon** is a mode of external cognitive mediation in which a cognitive agent can act on a result that requires a higher horizon than the one the agent independently retains in the current task because a critical part of the model resides in an external contour.
+
+*Notation — actual nesting depth (`N_depth_actual(S,T,t)`), task version (`TaskVersion_i`), execution strategy (`Strategy_i`), execution budget (`M_budget(S,T,t)`), retention budget (`Hold_budget`), verification budget (`Verify_budget`), and cost profile (`Cost_profile(S,T,t | H_req(T))`).*
 
 Such an external contour may be human, organizational, procedural, artificial, or mixed: an expert, mentor, team, community of practice, organizational memory, verification protocol, strong schema, AI system, or a combination of several supports. What matters is not the carrier by itself, but the distribution of the working model: where the distinctions, causality, criteria, verification, boundaries of applicability, provenance trace, and responsibility reside.
 
 A borrowed horizon arises when the external contour retains a critical part of `TaskVersion_i` or `Strategy_i`: the task frame, causal model, algorithm, required N-depth, checks, stopping conditions, or trace requirements. Such support can reduce `Cost_profile`, free `Hold_budget` and `Verify_budget`, and make the selected strategy feasible within the current `M_budget`. The full `T_use` includes trust, translation of the external model, recovery of result provenance, coordination, and control of boundaries of applicability. The obtained result does not establish the agent's own `H_work(S,T,t)` or `N_depth_actual(S,T,t)` until the agent has reconstructed the grounds, verification, and transfer.
 
 In THM, the borrowed horizon is not a new basic `H1–H5` level. It describes neither task structure nor maturity of the agent, but external access to a higher-order model without an increase in the agent's own `H_work(S,T,t)`. It can support action, reduce cost, improve verification quality, and create an opportunity to learn, but by itself it does not show that the corresponding horizon has become the agent's own working horizon.
-
 
 ### 17.1. General Principle: A Higher-Order External Model
 
@@ -5432,9 +5428,9 @@ When these conditions are met, a borrowed horizon becomes a controlled mode of e
 
 ## 18. IIS as External Cognitive Mediation
 
-*Notation — task frame (`TaskFrame`), task version (`TaskVersion_i`), execution strategy (`Strategy_i`), time budget (`Time_budget`), retention budget (`Hold_budget`), verification budget (`Verify_budget`), switching budget (`Switch_budget`), full cost of using a support (`T_use(S,T,X)`), working horizon (`H_work(S,T,t)`), and cost profile (`Cost_profile(S,T,t | H_req(T))`).*
-
 In this section, **artificial intelligence (AI)** denotes the technological basis—models, methods, and computational components. An **information-intellectual system (IIS)** denotes an organized external contour that combines AI, data, memory, an interface, instructions, tools, and rules for performing a task.
+
+*Notation — task frame (`TaskFrame`), task version (`TaskVersion_i`), execution strategy (`Strategy_i`), time budget (`Time_budget`), retention budget (`Hold_budget`), verification budget (`Verify_budget`), switching budget (`Switch_budget`), full cost of using a support (`T_use(S,T,X)`), working horizon (`H_work(S,T,t)`), and cost profile (`Cost_profile(S,T,t | H_req(T))`).*
 
 An IIS contour can do more than store, display, or structure material. It can identify, extract, classify, normalize, filter, forecast, recommend, and generate alternatives, explanations, diagrams, checks, plans, and transitions between formats. IIS therefore occupies a special place among external supports: it can act as an explicit co-processing contour or as an invisible preprocessing layer that presents the cognitive agent with an already processed signal.
 
@@ -5443,7 +5439,6 @@ An IIS contour can form or modify components of `TaskFrame`, `TaskVersion_i`, an
 Within THM, the cognitive agent performing intellectual work is a person or a human distributed cognitive system. IIS is treated as an external contour `X` that changes working conditions, the cost of using support, verification, transfer, and the borrowed-horizon mode. Functional participation by IIS does not give it a human motivational contour or moral or legal agency. If the cognitive agent does not retain, verify, and transfer the key distinctions, an IIS result does not count as growth in the agent's own `H_work(S,T,t)`.
 
 The defining feature of IIS is the sharp reduction in the cost of external coherence and preprocessing. Where an expert, a document, a team, prolonged reconstruction, or manual data normalization was previously required, IIS can rapidly generate text, a plan, an explanation, a diagram, a priority, a classification, a risk signal, or a normalized data stream. This makes IIS a powerful external support while also increasing the risk of false ownership of externally supplied coherence, examined later in Section 20, “False Clarity and False Horizons.”
-
 
 ### 18.1. General Principle: IIS as an AI-Based External Co-Processing Contour
 
@@ -5945,12 +5940,11 @@ An IIS result may remain operationally useful while retaining the status of an e
 
 ## 19. Forming and Transitional Horizons
 
-*Notation — execution strategy (`Strategy_i`), execution budget (`M_budget(S,T,t)`), cost profile (`Cost_profile(S,T,t | H_req(T))`), solution-method transfer (`Transfer(T)`), trace update (`Trace_update`), full cost of using a support (`T_use(S,T,X)`), reassembly tax (`T_adapt_pattern`), net support effect (`Support_net(S,T,X)`), actual nesting depth (`N_depth_actual(S,T,t)`), and task frame (`TaskFrame`); external support (`X`).*
-
 In THM, a horizon forms through a series of supported episodes in which external support reduces `Cost_profile`, helps the selected `Strategy_i` fit within the current `M_budget`, and supports substantive `Verify(T)` and `Transfer(T)`. The operational usefulness of an episode requires a positive `Support_net = Support_gain_eff - T_use`, where `T_adapt_pattern` is included in the full `T_use`. A developmental effect emerges when the episode leaves a `Trace_update / ΔW`, changes future independent reconstruction, and gradually reduces the amount of external model required for tasks of comparable complexity.
 
-At the level of cognitive mechanism, horizon formation means stabilization of distinctions, methods of context recovery, operators for constructing strategy, error criteria, and stopping conditions. The change appears in subsequent tasks: the cognitive agent assembles `TaskFrame` faster, retains sufficient `N_depth_actual`, performs verification, and transfers the principle to a modified case. A one-off high-quality result remains a supported episode; horizon formation is confirmed by a stable pattern across a series of tasks. The boundary with false clarity and the false horizon is developed in detail later in Part II, Section 20, “False Clarity and False Horizons.”
+*Notation — execution strategy (`Strategy_i`), execution budget (`M_budget(S,T,t)`), cost profile (`Cost_profile(S,T,t | H_req(T))`), solution-method transfer (`Transfer(T)`), trace update (`Trace_update`), full cost of using a support (`T_use(S,T,X)`), reassembly tax (`T_adapt_pattern`), net support effect (`Support_net(S,T,X)`), actual nesting depth (`N_depth_actual(S,T,t)`), and task frame (`TaskFrame`); external support (`X`).*
 
+At the level of cognitive mechanism, horizon formation means stabilization of distinctions, methods of context recovery, operators for constructing strategy, error criteria, and stopping conditions. The change appears in subsequent tasks: the cognitive agent assembles `TaskFrame` faster, retains sufficient `N_depth_actual`, performs verification, and transfers the principle to a modified case. A one-off high-quality result remains a supported episode; horizon formation is confirmed by a stable pattern across a series of tasks. The boundary with false clarity and the false horizon is developed in detail later in Part II, Section 20, “False Clarity and False Horizons.”
 
 ### 19.1. Why THM Needs a Mechanism of Horizon Formation
 
@@ -6186,14 +6180,13 @@ and transferable part of the model.
 
 ## 20. False Clarity and False Horizons
 
-*Notation — task version (`TaskVersion_i`), execution strategy (`Strategy_i`), execution budget (`M_budget(S,T,t)`), trace update (`Trace_update`), full cost of support use (`T_use(S,T,X)`), reassembly tax (`T_adapt_pattern`), and net support effect (`Support_net(S,T,X)`); external support (`X`).*
-
 False clarity is a local error of metacognitive calibration: an accessible and coherent result surface is experienced as sufficient understanding before independent reconstruction and verification. A false horizon is a stable mode across a series of tasks in which an external, partially assembled, or simplified model is systematically attributed to the cognitive agent's own working capacity. Actual `N_depth_actual`, domain-graph density, substantive `Verify(T)`, and `Transfer(T)` remain below the presumed level, yet the result influences subsequent `TaskVersion_i`, `Strategy_i`, and the self-assessment of `H_work`.
+
+*Notation — task version (`TaskVersion_i`), execution strategy (`Strategy_i`), execution budget (`M_budget(S,T,t)`), trace update (`Trace_update`), full cost of support use (`T_use(S,T,X)`), reassembly tax (`T_adapt_pattern`), and net support effect (`Support_net(S,T,X)`); external support (`X`).*
 
 The smoothness of a result reduces perceived uncertainty and can accelerate protective closure. Under a constrained `M_budget`, the human cognitive agent directs resources toward using the ready-made surface rather than reconstructing the grounds, checking exceptions, and separating the internally held model from the external one.
 
 A false horizon can arise even when `Support_net` is positive: external support genuinely helps produce a result and may be rational for the current action. The failure occurs at another level — the inference about model ownership and growth in capacity. If the episode does not create stable `Trace_update`, independent `Verify(T)`, and `Transfer(T)`, the quality of an externally supported result does not confirm the cognitive agent's own `H_work` or `N_depth_actual`.
-
 
 ### 20.1. General Principle: Coherence Is Not Understanding
 
@@ -7347,9 +7340,9 @@ For a medium- or high-risk task, failure to answer questions about task requirem
 
 ## 23. Final Map of External Cognitive Mediation
 
-*Notation — task-required horizon (`H_req(T)`), working horizon (`H_work(S,T,t)`), cost profile (`Cost_profile(S,T,t | H_req(T))`), substantive verification (`Verify(T)`), solution-method transfer (`Transfer(T)`), effective working capacity (`R_eff(S,D,T,t)`), and full cost of using the support (`T_use(S,T,X)`).*
-
 The external contour (Part II) is not an add-on to already completed thinking. It participates in retention, verification, reconstruction, learning, delegation, horizon formation, and the emergence of false clarity. An account of the external contour must therefore go beyond listing external means. It must identify when an external contribution helps the human cognitive agent retain a working model, when it forms a new capacity, when it remains a delegated part of the work, and when it creates a false horizon.
+
+*Notation — task-required horizon (`H_req(T)`), working horizon (`H_work(S,T,t)`), cost profile (`Cost_profile(S,T,t | H_req(T))`), substantive verification (`Verify(T)`), solution-method transfer (`Transfer(T)`), effective working capacity (`R_eff(S,D,T,t)`), and full cost of using the support (`T_use(S,T,X)`).*
 
 The final map answers four questions separately:
 
@@ -7381,7 +7374,6 @@ Therefore, a positive net effect is compatible with:
 The neurocognitive layer of Part II records that external support changes the distribution of attention, working memory, context recovery, inhibition of premature closure, error checking, and M-mobilization.
 
 At the operational level, the same changes are described through the distribution of the task frame, execution strategy, execution budget, substantive verification, next step, and responsibility. The neurocognitive perspective shows what intellectual work the human cognitive agent actually continues to perform. The operational perspective shows where the model and task-control contour reside. The final map must preserve both layers.
-
 
 ### 23.1. Layers of the External Contour
 
@@ -9006,15 +8998,15 @@ Part IV examines how these functions become available, stable, domain-organized,
 
 ## 34. Why Thinking Cannot Be Discussed Outside Development
 
+Parts I–III described thinking as work with reconstructable working models. The human cognitive agent selects a signal, assembles an object, retains relations, launches cognitive cycles, unfolds cascades of verification, uses external supports, forms a working domain index, and distributes the flow among people and artifacts. The working horizon has been dynamically refined as cg-flow ownership, while cognitive authorship has been defined as ownership of the semantic assembly of the produced artifact, available for reconstruction, verification, correction, and transfer.
+
+These mechanics do not appear all at once as a ready-made set of functions, nor do they unfold identically at different stages of development. What changes is not the architecture of THM but the working availability of operations: what the human cognitive agent can retain without disintegration, what depth of relation they can verify, how long they preserve a criterion, how they return after a break, how they use external support, and whether they turn an externally specified model into their own mode of domain work.
+
 *The following notation describes external support: working horizon (`H_work`), effective support gain (`Support_gain_eff`), support use cost (`T_use`), reassembly tax (`T_adapt_pattern`) as a component of `T_use`, and net support effect (`Support_net`).* The net effect of external support is defined as:
 
 ```text
 Support_net = Support_gain_eff - T_use
 ```
-
-Parts I–III described thinking as work with reconstructable working models. The human cognitive agent selects a signal, assembles an object, retains relations, launches cognitive cycles, unfolds cascades of verification, uses external supports, forms a working domain index, and distributes the flow among people and artifacts. The working horizon has been dynamically refined as cg-flow ownership, while cognitive authorship has been defined as ownership of the semantic assembly of the produced artifact, available for reconstruction, verification, correction, and transfer.
-
-These mechanics do not appear all at once as a ready-made set of functions, nor do they unfold identically at different stages of development. What changes is not the architecture of THM but the working availability of operations: what the human cognitive agent can retain without disintegration, what depth of relation they can verify, how long they preserve a criterion, how they return after a break, how they use external support, and whether they turn an externally specified model into their own mode of domain work.
 
 Part IV therefore treats the ontogenesis of horizons of thinking as the development of **working availability**. Work at a given order of hierarchical complexity must become not merely possible in a supported episode but sufficiently stable, recoverable, verifiable, correctable, and transferable.
 
@@ -9040,7 +9032,6 @@ flowchart TD
 The diagram shows how the availability of operations, stability of the working model, cg-flow ownership, formation of the cognitive task-model network, internalization of ways of working with external supports, and transfer converge in the working horizon (`H_work`).
 
 The main error in reading development is to count any supported result as a formed horizon. The environment, a mentor, a group, an interface, or AI can temporarily raise the quality of work above the human cognitive agent's stable level. Development begins where supported work leaves a trace: a new task model, a new verification move, a new sufficiency criterion, a more precise working domain index, an ability to recover the course of a solution, or an ability to transfer the assembly to adjacent material.
-
 
 ### 34.1. One Set of Mechanics, Different Availability of Functions
 

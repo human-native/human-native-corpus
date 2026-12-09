@@ -934,6 +934,8 @@ These boundaries define the document’s epistemic status. **PLH is a scientific
 
 Sustained growth in a system requires all three parameters to be present together.
 
+In collaborative work, an intervention can improve current output and move part of the cost into the next cycle. The assessment starts with three questions. What outcome does the decision deliver now? What will participants still be able to do in the next task? Which purpose tells us whether the accumulated change is useful? These questions link the total cost of cooperation to tactical fuel, the strategic frame, and the mission.
+
 #### 4.1.1. ST — Tactical Fuel
 What the system obtains now:
 
@@ -1097,6 +1099,8 @@ Check whether participation is meaningful by asking if someone can present an ob
 This section makes Pragmatic Lean Humanism (PLH) a working protocol for an initial assessment of a company, project, program, institution, individual decision, or recurring practice of interaction.
 
 Use the questions together. A positive answer in one area cannot compensate for undetected degradation in another.
+
+In the education example in §9, the time spent by students and the teacher shows what a ready-made table contributes to current work. A student's ability to recognize paired observations independently in new data shows what transfers to the next task. The aim of the course, choosing a comparison method on sound grounds, determines which outcome the program needs.
 
 ### 8.1. Tactical Fuel
 - What actual outcome is the system obtaining now?

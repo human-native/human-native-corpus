@@ -494,6 +494,8 @@ Program mode applies to the dependencies listed in Section 3.1. At this stage, c
 
 Section 5.5 defines the substantive minimum for transferring work. Record the transition itself: what result has been obtained, what decision it enables, and what signal sends work back to research, HNA, HND, or implementation, or restricts its use. The management system or instrumental layer determines the format, owners, and method of transfer.
 
+**Example. Handing over requests between shifts.** In a field service, the next shift regularly has to clarify which check was already performed and why the next step was chosen. The initial explanation is that staff interpret the handover rules differently. The program starts with HNA. The shifts agree on a procedure and test it in one area. If the form itself loses information, the team responsible for its design will also need the pilot results.
+
 ## Section 9. HNF Requirements for Pilots and Decisions
 
 A pilot is a limited test of a hypothesis about a change mechanism in real or approximate working conditions. It provides material for the next decision and for changing the result's status in the corpus.
@@ -549,6 +551,8 @@ Longitudinal benefit, universal applicability, and changes to the stable core re
 
 The final assessment distinguishes first achieving an adequate result, maintaining it reproducibly, and restoring it after conditions change. Recovery is assessed against the result of the entire affected system, including transition time, additional costs, and consequences for other initiatives. Development of capability is demonstrated by an expansion of the solution methods that are available and can be used reproducibly.
 
+In the shift handover example, staff completed the form faster. When a condition of the visit changed, the receiving shift still had to work out why it had been scheduled. The review found that the form displays the status of the request and loses the basis for the choice. The program refers the design question to HND and continues the HNA work on who records the grounds and who notices when they change. In the next pilot, both teams check how long it takes to reconstruct a case, how often clarification is needed, and the quality of decisions after conditions change.
+
 ### 9.4. Status of the Result in the Human-Native Corpus
 
 After review, the result is designated a hypothesis, pilot material, a negative or limiting result, a candidate practice, a proposal to change instrumental material, or an evidence package for separate review of a more stable layer.
@@ -591,6 +595,8 @@ Status may be raised, lowered, restricted by context, or left undetermined.
 | Change the stable core | Revise a foundational model or its grounds under a more rigorous evidence contract |
 
 A pilot can support publication and a change to an applied tool. A change to a strategic document or the stable core requires additional grounds.
+
+After the first pilot, the service may decide to continue a limited test of the revised form. In the Corpus, the same result remains pilot material. It shows faster form completion under the tested conditions and a limitation of the handover between shifts. Broader use gains support if the revised form and work practice reliably preserve decision quality when conditions change.
 
 ### 10.3. Progression to an Established Practice
 

@@ -119,6 +119,8 @@ The added cognitive cost of adaptation arises chiefly from representation and in
 
 The goal is to reduce cognitive cost while preserving decision quality. This involves reducing added cognitive cost, stabilizing contexts, supporting the development of automatic skills where safe, and designing ways to assemble meaning and check understanding.
 
+**Example. Resuming work on a claim after an interruption.** A specialist checks whether a warranty applies to a particular batch. Identifying the batch and checking the warranty restriction are necessary with any interface. If the date of sale, batch number, and findings of a previous check have to be gathered again from three views, that part of the cost comes from the way the work is organized. If the specialist is regularly called to another channel, the operating conditions increase the cost of resuming the task.
+
 ---
 
 ## 4. Principles of human-compatible design
@@ -220,6 +222,8 @@ During a **pilot**, subjective assessments such as NASA-TLX serve as **verificat
 
 CEF distinguishes **rapid proxy signals** from **slower outcomes**. The first group includes time to resume, switching frequency, clarification loops after handoff, and verification burden. The second covers changes in decision quality, near misses, accumulating rework, and declining robustness of the scenario. An engineering assessment looks for agreement across proxies and checks whether the cost has moved downstream.
 
+In the warranty example, observation starts when staff return after an interruption. Record separately the time to reconstruct the context, repeated requests for information, and errors in the warranty decision. Compare cases of similar difficulty and completeness of initial information. A reduction in time at the same quality indicates what work a change in representation may have removed.
+
 ### 5.2. Basic metrics
 
 **Behavioral measures for routine work, derived from the work context**
@@ -282,6 +286,8 @@ The first test also uses a comparable case in which the changed feature remains 
 If the pilot also tests acquisition, conduct a separate individual trial after a pause. Make the initial answer, diagram, and dialogue history temporarily unavailable. In the changed task, the participant reconstructs the grounds for the choice, the constraints, and the reasons for rejecting other options. Record what the participant did before the first cue, what help they needed, and which decision they could justify.
 
 **Step 5. Draw a conclusion.** State the effect on each measure, the agreement between rapid proxies and slower outcomes, trade-offs, delays, and compensating transfers of cost. Recommend scaling or reversal as appropriate.
+
+For a pilot on warranty claims, compare the old and new forms under the same decision rule. In the new form, retain the grounds for the latest check beside the batch number. In one test, change the rule for the batch while the form remains available. In the other, remove access to the usual form while keeping the rule unchanged. The first test shows whether staff noticed the change and could revise the decision. The second shows what materials and time they needed to reconstruct the grounds and continue.
 
 ### 6.3. Acceptance criteria
 

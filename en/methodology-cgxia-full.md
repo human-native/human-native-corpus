@@ -350,6 +350,8 @@ The contract describes domain entities, occurrences, function assignments, group
 
 ## 3. Cross-Cutting Design Decisions and Architectural Patterns
 
+A page describing a service should make a material restriction available before someone submits a request. The description identifies who the restriction applies to. The structure determines where the answer belongs. The user journey keeps the condition accessible when someone arrives directly at the form or returns after a pause. Cross-cutting patterns help keep these decisions aligned.
+
 ### 3.1. Progressive Disclosure, Motivation, and Focus
 
 Progressive disclosure relates the order of answers to changes in the person’s working model. Start with the entry question, identify the immediate decision, and check what next step becomes appropriate once it has been answered. Demand frequency is one input to priority. An important prohibition or condition of applicability must come before the decision even if few people ask about it explicitly. At an entry people revisit frequently, place the key answer next to a recognizable label and make its basis accessible.
@@ -487,6 +489,8 @@ Functional cues for elements are described in CgX Schema, §4. IA checks whether
 The evaluator records the expectation before the transition and then the observed outcome. Check the destination screen’s purpose, required information, consequences of acting, and recovery of prior context. Compare designs with the same scenario, including an incorrect expectation based on a familiar cue and a legitimate exception. Record return, retry, and declining to proceed as distinct outcomes.
 
 ## 4. Building, Verifying, and Applying the Architecture
+
+A test brings decisions made at different scales together in a single reader action. In the service example, observe whether people find the condition that applies to them, understand the consequences of submitting a request, and can continue after an interruption. If people misunderstand, begin by examining how the condition is worded. If they miss it, check where and when it appears along the way.
 
 ### 4.1. A Reproducible Design Process
 

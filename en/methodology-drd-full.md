@@ -62,6 +62,8 @@ flowchart LR
 
 D-R-D distinguishes four related components. They describe different objects and can coexist. The working base records the supported grounds, a hypothesis is a testable claim, an experimental layer is a bounded part of the implementation, and a candidate for deployment is the status of a change after verification.
 
+Validated knowledge, hypotheses, and useful implementation come together within one cycle. The working base delivers an outcome under known conditions. The hypothesis specifies what change may improve it and under which conditions. Useful implementation provides a setting for a bounded test while the validated part continues to perform its function.
+
 ### 4.1. Supported Working Base
 
 The knowledge, methods, components, and constraints sufficient to produce a useful outcome at an acceptable risk in the stated context.
@@ -167,6 +169,8 @@ Four outcomes are permissible:
 After the decision, update the supported base, constraints, risk map, documentation, and conditions for reuse. This turns local experience into an improved shared ability to act.
 
 Return the grounds for unchosen approaches and conditions for reconsidering them to the knowledge base. An option that was refuted, one that was tested insufficiently, and one that was too costly under current conditions retain distinct assessments. For a practically significant alternative, specify how to recover its grounds, what resources a test would require, and what change in conditions would justify returning to it.
+
+In the next cycle, a confirmed result becomes part of the working base within the limits of the test. If the next site differs in its equipment, personnel, or cost of error, transfer becomes a separate hypothesis. Each cycle advances useful deployment while clarifying which knowledge can support the next decision.
 
 ## 6. Transition Checkpoints
 
@@ -466,6 +470,8 @@ The core program uses tested instructional elements. Several groups try a new fe
 ### 20.3. Production Process
 
 The production line retains its supported operating procedure. A new sequence of operations is tested in a bounded part of the line, with criteria for quality, safety, time, rework, and recovery after failure. Scaling follows assessment of average gains and high-risk deviations.
+
+Suppose a test confirms the benefit of a new sequence on one line and with one material. The team adds the sequence, quality criteria, and rollback procedure to the working base within the tested conditions. A different material calls for a separate hypothesis. Processing conditions change, so the possibility of transfer is tested in the next bounded cycle. The first result lets the team retain the improvement already obtained and plan the second test more precisely.
 
 ### 20.4. Organizational Change
 
