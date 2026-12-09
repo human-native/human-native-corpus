@@ -14,7 +14,7 @@ For digital product design, begin with [Cognitive Experience (CgX)](methodology-
 - Adaptation Threshold Dynamics and Systemic Effects of Distributed Cognition (ATD) · [Reader](foundation-adt-reader.md) · [Full text](foundation-adt-full.md)
 - Think Horizons Model (THM) · [Reader](foundation-thm-reader.md) · [Full text](foundation-thm-full.md)
 - Cross-Scale Cognitive Mechanics (CCM) · [Full text](foundation-ccm-full.md)
-- Cognitive Mechanics. A Disciplinary Manifesto · [Full text](foundation-cognitive-mechanics-manifesto-full.md) · [Source excerpts](foundation-cognitive-mechanics-manifesto-sources.md)
+- Cognitive Mechanics. A Disciplinary Manifesto · [Full text](foundation-cognitive-mechanics-manifesto-full.md) · [Source excerpts](foundation-cognitive-mechanics-manifesto-full.md#model-source-excerpts)
 
 ## Principles, practice, and organization
 

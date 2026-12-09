@@ -14,7 +14,7 @@
 - ATD · [Краткое изложение](foundation-adt-reader.md) · [Полный текст](foundation-adt-full.md)
 - THM · [Краткое изложение](foundation-thm-reader.md) · [Полный текст](foundation-thm-full.md)
 - CCM. Сквозная когнитивная механика · [Полный текст](foundation-ccm-full.md)
-- Когнитивная механика. Манифест дисциплины · [Полный текст](foundation-cognitive-mechanics-manifesto-full.md) · [Разбор оснований](foundation-cognitive-mechanics-manifesto-sources.md)
+- Когнитивная механика. Манифест дисциплины · [Полный текст](foundation-cognitive-mechanics-manifesto-full.md) · [Разбор оснований](foundation-cognitive-mechanics-manifesto-full.md#model-source-excerpts)
 
 ## Принципы, практика и организация
 

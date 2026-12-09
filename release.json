@@ -1,5 +1,5 @@
 {
-  "edition": "corpus-2026-12-09",
+  "edition": "corpus-2026-12-09-r1",
   "date": "2026-12-09",
   "publisher": "Human-Native Corpus",
   "repository": "https://github.com/human-native/human-native-corpus",
@@ -476,12 +476,17 @@
       "doi": "10.5281/zenodo.24990911",
       "series_doi": "10.5281/zenodo.24990910",
       "metadata": {
-        "version": "1.0",
-        "title": "Когнитивная механика",
-        "description": "<p>The disciplinary manifesto defines a research programme for the organization of human cognition across individuals, groups and institutions, and the transmission of grounds for decisions.</p>",
-        "resource_type": {
-          "id": "publication-workingpaper"
-        },
+        "additional_titles": [
+          {
+            "lang": {
+              "id": "eng"
+            },
+            "title": "Cognitive Mechanics",
+            "type": {
+              "id": "translated-title"
+            }
+          }
+        ],
         "creators": [
           {
             "affiliations": [
@@ -503,17 +508,67 @@
             }
           }
         ],
-        "rights": [
-          {
-            "id": "cc-by-4.0"
-          }
-        ],
+        "description": "<p>The disciplinary manifesto defines a research programme for the organization of human cognition across individuals, groups and institutions, and the transmission of grounds for decisions. Appendix 2 includes the cited excerpts from the 9 December 2026 editions of THM, ATD, CCM, CgX, and DMF.</p>",
         "languages": [
           {
             "id": "eng"
           },
           {
             "id": "rus"
+          }
+        ],
+        "publication_date": "2026-12-09",
+        "publisher": "Zenodo",
+        "related_identifiers": [
+          {
+            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09-r1",
+            "relation_type": {
+              "id": "ispartof"
+            },
+            "scheme": "url"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998072",
+            "relation_type": {
+              "id": "references"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998019",
+            "relation_type": {
+              "id": "references"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998093",
+            "relation_type": {
+              "id": "references"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24998102",
+            "relation_type": {
+              "id": "references"
+            },
+            "scheme": "doi"
+          },
+          {
+            "identifier": "10.5281/zenodo.24990909",
+            "relation_type": {
+              "id": "references"
+            },
+            "scheme": "doi"
+          }
+        ],
+        "resource_type": {
+          "id": "publication-workingpaper"
+        },
+        "rights": [
+          {
+            "id": "cc-by-4.0"
           }
         ],
         "subjects": [
@@ -545,28 +600,8 @@
             "subject": "Human-Native Corpus"
           }
         ],
-        "additional_titles": [
-          {
-            "title": "Cognitive Mechanics",
-            "lang": {
-              "id": "eng"
-            },
-            "type": {
-              "id": "translated-title"
-            }
-          }
-        ],
-        "publication_date": "2026-12-09",
-        "publisher": "Zenodo",
-        "related_identifiers": [
-          {
-            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
-            "scheme": "url",
-            "relation_type": {
-              "id": "ispartof"
-            }
-          }
-        ]
+        "title": "Когнитивная механика",
+        "version": "1.0"
       },
       "members": [
         {
@@ -2565,125 +2600,6 @@
           "path": "en/corpus-claims-bibliography.md",
           "language": "en",
           "role": "bibliography"
-        }
-      ]
-    },
-    {
-      "doi": "10.5281/zenodo.24990922",
-      "series_doi": "10.5281/zenodo.24990921",
-      "metadata": {
-        "version": "1.0",
-        "title": "Когнитивная механика. Источники",
-        "description": "<p>Source excerpts associated with the Cognitive Mechanics disciplinary manifesto.</p>",
-        "resource_type": {
-          "id": "publication-workingpaper"
-        },
-        "creators": [
-          {
-            "affiliations": [
-              {
-                "name": "Independent researcher; YuLab, Lipetsk, Russia"
-              }
-            ],
-            "person_or_org": {
-              "family_name": "Yudin",
-              "given_name": "Andrey A.",
-              "identifiers": [
-                {
-                  "identifier": "0009-0004-0432-5336",
-                  "scheme": "orcid"
-                }
-              ],
-              "name": "Yudin, Andrey A.",
-              "type": "personal"
-            }
-          }
-        ],
-        "rights": [
-          {
-            "id": "cc-by-4.0"
-          }
-        ],
-        "languages": [
-          {
-            "id": "eng"
-          },
-          {
-            "id": "rus"
-          }
-        ],
-        "subjects": [
-          {
-            "subject": "cognitive science"
-          },
-          {
-            "subject": "distributed cognition"
-          },
-          {
-            "subject": "research programme"
-          },
-          {
-            "subject": "decision making"
-          },
-          {
-            "subject": "human agency"
-          },
-          {
-            "subject": "Cognitive Mechanics"
-          },
-          {
-            "subject": "когнитивная механика"
-          },
-          {
-            "subject": "манифест дисциплины"
-          },
-          {
-            "subject": "Human-Native Corpus"
-          }
-        ],
-        "additional_titles": [
-          {
-            "title": "Cognitive Mechanics. Sources",
-            "lang": {
-              "id": "eng"
-            },
-            "type": {
-              "id": "translated-title"
-            }
-          }
-        ],
-        "publication_date": "2026-12-09",
-        "publisher": "Zenodo",
-        "related_identifiers": [
-          {
-            "scheme": "doi",
-            "identifier": "10.5281/zenodo.24990911",
-            "relation_type": {
-              "id": "issupplementto"
-            },
-            "resource_type": {
-              "id": "publication-workingpaper"
-            }
-          },
-          {
-            "identifier": "https://github.com/human-native/human-native-corpus/tree/corpus-2026-12-09",
-            "scheme": "url",
-            "relation_type": {
-              "id": "ispartof"
-            }
-          }
-        ]
-      },
-      "members": [
-        {
-          "path": "ru/foundation-cognitive-mechanics-manifesto-sources.md",
-          "language": "ru",
-          "role": "source_excerpts"
-        },
-        {
-          "path": "en/foundation-cognitive-mechanics-manifesto-sources.md",
-          "language": "en",
-          "role": "source_excerpts"
         }
       ]
     },

@@ -20,7 +20,6 @@
 | Идеальный шторм или единый механизм? | 1.0 | [Текст](ru/corpus-adt-problem-full.md) | [Text](en/corpus-adt-problem-full.md) | [10.5281/zenodo.24990916](https://doi.org/10.5281/zenodo.24990916) |
 | Карта тезисов и оснований Human-Native Corpus | 1.0 | [Текст](ru/corpus-claims-full.md) | [Text](en/corpus-claims-full.md) | [10.5281/zenodo.24990918](https://doi.org/10.5281/zenodo.24990918) |
 | Источники карты тезисов и оснований | 1.0 | [Текст](ru/corpus-claims-bibliography.md) | [Text](en/corpus-claims-bibliography.md) | [10.5281/zenodo.24990920](https://doi.org/10.5281/zenodo.24990920) |
-| Когнитивная механика. Источники | 1.0 | [Текст](ru/foundation-cognitive-mechanics-manifesto-sources.md) | [Text](en/foundation-cognitive-mechanics-manifesto-sources.md) | [10.5281/zenodo.24990922](https://doi.org/10.5281/zenodo.24990922) |
 | Фреймворк создания доменных моделей (DMF) | 2.0 | [Текст](ru/methodology-dmf-full.md) | [Text](en/methodology-dmf-full.md) | [10.5281/zenodo.24998102](https://doi.org/10.5281/zenodo.24998102) |
 | Фреймворк когнитивной эргономики (CEF) | 2.0 | [Текст](ru/methodology-cef-full.md) | [Text](en/methodology-cef-full.md) | [10.5281/zenodo.24998111](https://doi.org/10.5281/zenodo.24998111) |
 | Информационная архитектура | 1.0 | [Текст](ru/methodology-cgxia-full.md) | [Text](en/methodology-cgxia-full.md) | [10.5281/zenodo.24990924](https://doi.org/10.5281/zenodo.24990924) |
